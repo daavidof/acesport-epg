@@ -2375,16 +2375,6 @@ Een round-up van de dag met het belangrijkste en opvallendste (inter)nationale s
     <icon src="https://iptv-epg.org/images/uefvFkmXNZcU6FjEQ9MbQlw1hoiJ8exvI0r-DLB3nDd049LSl4UhIXt7lZGphnrfjfXd0705wx2t9kHsf_WXnWWmb21ldHu9RjlZZ1w4Qhbjj039qdjqyo4RMQND2W7zZXPLvJNjDarZsYG-0cGWCZe1Fl6ncE0WXEpat56QO4ZMXoJXd2JpUPkUaLPTKC-29t35Dz8ocJAVrQyT5ut1jOGscp5lHkPbLMnUU1k2OKGb25Q_tDsaoKD4m_OaeePfEgqthUYjV3IKSjBMDRy44wBV44eZ52FGljayxYo2wUc279O3UA" />
     <title lang="nl">ESPN Vandaag</title>
   </programme>
-  <programme start="20261205000500 +0000" stop="20261205001500 +0000" channel="ESPN2.nl">
-    <category lang="nl">Sport</category>
-    <category lang="nl">Voetbal</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="nl">Telstar - FC Groningen
-Samenvatting van de wedstrijd Telstar - FC Groningen uit de 15e speelronde van de VriendenLoterij Eredivisie.</desc>
-    <icon src="https://iptv-epg.org/images/DBefEP3h-wGKEGZuFy1fA66JEjmS-oE41aLGCNLtfXDVg9RQhd7rBAU1jB_t35PTNOCVBc9TBDW6vVkb9LcJRlkTQt_jVtOnDTN00I56ePhr0nk-SGJAyJkt6VtXIR-zeHAsnLPC1ipL7-5OvdmV5L3wrt--EoB3XAQWgHOyoweLPzhZKk1Ixeb2rQrQjTQ9ixL6IiiuPfNzl_E9NbPOl-_Mcfxz7Ale6tatvF0aYGk2wYnVcSAmRjiXcsqSpY9dhx24LNZ0MkOtFt6ornyC6y9JkGHtFYqMVF__XUGIWZTBVLjPyw" />
-    <title lang="nl">VriendenLoterij Eredivisie Hoogtepunten</title>
-  </programme>
   <programme start="20261205001500 +0000" stop="20261205012500 +0000" channel="ESPN2.nl">
     <category lang="nl">Sport</category>
     <category lang="nl">Voetbal</category>
@@ -5037,17 +5027,6 @@ Het voetbalweekend op ESPN begint al op vrijdagmiddag als Wouter Bouwman en Yord
     <episode-num>S5 E20</episode-num>
     <icon src="https://iptv-epg.org/images/9BESCTo0vZwVmEDbqB72u1mVTU-V0RCcpzxPwSXNdyl_aGjnNwRSIhBrwoaiHpOj1400uP6cmxno3s17y5KM5lTRMhvrPXVHU6pri8cJ9sNMTsSupo023ayhZugza52-l_cEceoJPg79XMWfJp_hgLHPGLDtGuUsbL88W4Ol4uCxei8NkgVaa4L94dPFkjlJo4pAs6CpsuaJSQFpzjtIWerhpvtmwJmc1r-rlSNlalp05qM8hMOuBOLq0tlqR_1ktQ9VHBsDQ-K-4BHuxyvSf7RZZLyFH4tFPNSAX7VRbsFUzw8y_w" />
     <title lang="nl">De Voetbalkantine</title>
-  </programme>
-  <programme start="20261205000000 +0000" stop="20261205010000 +0000" channel="ESPN4.nl">
-    <category lang="nl">Sport</category>
-    <category lang="nl">American Football</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="nl">E243 — Aflevering 243
-In NFL Live worden van maandag tot en met vrijdag alle ins en outs over de NFL besproken.</desc>
-    <episode-num>E243</episode-num>
-    <icon src="https://iptv-epg.org/images/DOdt3knajEviJb0_Rq83W0zT3AbF8zkhFyFE0bHPsR7wmiE534heS9IkEmaidBK9bvDaTsJ9PLVCmuIM7crZsma7nyagz5-gKZ5YTNzy3o6y00WpkYHh0SK7oZyI61hc7NXx4t6_TmDEGLkVCm6E_ZDoGVSdhaSo7chpIy65eFVbwwEMlQmKMY3CvE4F6hxIrerBGvjgq0Lqldwa4IN2ypv_v4uCJAwc00EislH6DPYZ6B6WmBPcaXe_b58kp1dq2syFiLPk-BrhUTzktadc5L45VJtw6U2Z1mrwn3I1VUTRzYWBTA" />
-    <title lang="nl">NFL Live</title>
   </programme>
   <programme start="20261205010000 +0000" stop="20261205012500 +0000" channel="ESPN4.nl">
     <category lang="nl">Sport</category>
@@ -13544,16 +13523,6 @@ Coverage of the LALIGA season.</desc>
     <title lang="en">LaLiga</title>
     <live />
   </programme>
-  <programme start="20261205000000 +0000" stop="20261205030000 +0000" channel="PremierSports2.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Ice Hockey</category>
-    <date>2026</date>
-    <desc lang="en">San Jose Sharks at New York Islanders
-UBS Arena is the stadium for this NHL regular season matchup between the New York Islanders and the San Jose Sharks.</desc>
-    <icon src="https://iptv-epg.org/images/z7dDQyCbKhp7KhVJxi0d4ZRCjON62hswjvgVaqpoNI87G5TLno9FYUztqtgw5ZE20S1E1pFYJ0ty1HhJfUWkw3VLQhFKBzyrPceYjKK1iBalbmmkCGWtdzP3tE00IvMl3mOStyJSMYIM3x4yKb2emAjb7RutA3Z_cBQC89AhbpgtRQtnGSm3_15jOgHYro----06AH4w2MIr18R88S4h2SFq9Rpo6ByoMSxCoxv1FKS6EPZLlAr8TrHJY5z5QEWoYrLO40j3iRI8Mba1jOFLah4QuldZztcWP21huwoD28gIwtIdJyhwVqf87n25E_6RlCUhryfl" />
-    <title lang="en">NHL Hockey</title>
-    <live />
-  </programme>
   <programme start="20261205030000 +0000" stop="20261205033000 +0000" channel="PremierSports2.uk">
     <category lang="en">Sports</category>
     <category lang="en">Documentary</category>
@@ -14777,15 +14746,6 @@ Watch all the best NHL post-season action, as The NHL Awards Show and Draft Day 
     <episode-num>E534</episode-num>
     <icon src="https://iptv-epg.org/images/R4sC7JPgeLOSwPtPS4i2XQcnZvgKBIf8iLL9UFY6CSJcEiP3L6WJj3Mt9PZrAdzx8zeLZCC8U7KJlPpXvKVyN6ttnvVeKH3hKaDYqK6TIShr1cvvvocp0gJqfWkKW0ljq0hz_z3mlFQyIiIP6oxXEo62s6jAe1bH6OMlHJmVY7RIjJNQVDKXJlF5AoSzOVxHy7YtFQ3pUnfxpRziJoccdpsKGCUUCGaM_8f6fc5GntUGvAY1Zq9k1sDOioy8jhOv3-4cc5BmqC-na2A_l2XzfEU_PV6NIxV9uebdpGzxKIg9DerR9KCtwkAmy0rg2k-QclG8H2yV" />
     <title lang="en">NHL Hockey</title>
-  </programme>
-  <programme start="20261205000000 +0000" stop="20261205024500 +0000" channel="SkySportsFootball.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <date>2022</date>
-    <desc lang="en">2016: Manchester City v Liverpool
-Relive the classic 2016 EFL Cup Final between Manchester City and Liverpool.</desc>
-    <icon src="https://iptv-epg.org/images/HliYFcYpmkQHBNE1vX3wVOBnJ64t_yXlTWXD2_HpBLMEpA-6nCmFIlky_FhgnipZ8sfnSnZaQt3Tjuu0sD9WiL8jH8-2tAftMKDsXrfznwzGGbm5HX5AyEGhSoOVaZiqFPTU9UqmLz66Q9SZKTGRJX8yusrNj4sfxIEfoY-rh6UG2CEeoP0eHMAhFakpwEEhadiebcThazpyVa98nMKkqTz8XO7oXzMqhx_5Jhfgj2ngQNWO9sHP612wj26-fW6XLWky3m9AKVJ7WL9l3WP5Aceg3zV1i5XsiH0tytrC2xjNoxTS4w5fuXiC2TflG6DOi_eNcGof" />
-    <title lang="en">EFL Cup Retro</title>
   </programme>
   <programme start="20261205024500 +0000" stop="20261205030000 +0000" channel="SkySportsFootball.uk">
     <category lang="en">Sports</category>
@@ -17805,13 +17765,6 @@ A round-up of the Scottish Premiership action from the latest round of fixtures 
     <desc lang="en">The story of the greatest year in the history of Aberdeen, when the yet to be knighted, Alex Ferguson, guided the club to two European trophies in the space of six months.</desc>
     <icon src="https://iptv-epg.org/images/ZDQA4aWvzltZL5oEUFX8L9uFA2OqFV5foobkt-E-VUql5yHA6foj4a8_gZuSz8h_wCgBcY_oV3NeS_AnmAC300WHQjFIELzD7VkH-Q_UuLfTyJe-WefKf_7ilYBR_n55xCYrhuvfajGIn4YMDp1zL3gODzUXmCtqHLWLBb7_nUW5ag2bBpGCBRgfNnf5llUwpdLEsR0c62Ttvpcc5yBFmHO5BGkZ9B46dGXYwH7amY0w82OaekLEFIRmxwfzKrJjCHoh97kMRZVvWzoVLgKBGXVw9VRrdpg5sNWusbwCEKXr2uVijyCnXz2CWTXrqrjTG3gadID2O7P8yflUSVhxmRs" />
     <title lang="en">1983: When Aberdeen Ruled Europe</title>
-  </programme>
-  <programme start="20261205000000 +0000" stop="20261205010000 +0000" channel="SkySportsMainEvent.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Sports Talk</category>
-    <desc lang="en">Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers.</desc>
-    <icon src="https://iptv-epg.org/images/jXpq-epDhU7y7hMqmF4KrtTlywN0d74iWsnUutKAsridWX4Huq44giGNAMe-XciyLsdz5N5_ALVXr6IJQhlJys67qLd3z-p9_r2wWvaYMQToV9k5ATJuTRb9YoJh7Rl5iOo_NNSIRRAILGTdZoYoiU9GDz4cY4SrNuJ2fzR8f8SOI9nZMc8pkoxH6fJh3WfsFvj4wYxfnQ9hpPYPn3QvIOST8rOZWg7JlYjt6DHLLUt3zrJxyqKjWWaGz1afUNx6pZ3Eku4LPw7-7s1APskkR83sHZJT9xtY9KXGDrNMjijFn5YiLG-_wiSGIV4lKNowbx28B4HZ8qpsnNOxmWZ0zj4S" />
-    <title lang="en">Sky Sports News</title>
   </programme>
   <programme start="20261205010000 +0000" stop="20261205060000 +0000" channel="SkySportsMainEvent.uk">
     <category lang="en">Sports</category>
@@ -22379,16 +22332,6 @@ FIS Ski Jumping World Cup action from the men's team HS142 in Titisee-Neustadt, 
     <title lang="en">FIS World Cup Ski Jumping</title>
     <live />
   </programme>
-  <programme start="20261205000000 +0000" stop="20261205003000 +0000" channel="TNTSports2.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Biathlon</category>
-    <date>2026</date>
-    <desc lang="en">Hochfilzen: Women's Sprint
-Action from the women's sprint at the Biathlon World Cup in Hochfilzen, Austria.</desc>
-    <icon src="https://iptv-epg.org/images/oWbAkfg6PfCqLSAiGLYQlLdas1C9zxRj7jTjLTajrwUQbQykBGSGj4vAfcUkb4u-E8ipLc-QP7aOZ3crB6YhDC8mva4Yk_3C1CUDqbfonWs2s3KHH2BRn5EaHEOUXYqVUREEYl29-rKbCMT-JbPq544YW0K8Dn_Cz_l5g_pVrtBkoChEVUDfy8GuqxajrdzOTorPWn_t08POm14dcBoz-1wQzS0cdSQ-LNZlwBiChi5zjhAj031WYSMF-ZkkpfaiZGlEtwfYgUx5STUWDJ_xUwwxqx0qHqv-2QI69doPs6gI8nop4GBaMrkETbbnkFpEdtqezgnc" />
-    <title lang="en">IBU World Cup Biathlon</title>
-    <live />
-  </programme>
   <programme start="20261205003000 +0000" stop="20261205010000 +0000" channel="TNTSports2.uk">
     <category lang="en">Sports</category>
     <category lang="en">Biathlon</category>
@@ -24040,16 +23983,6 @@ Highlights of all the best action from the Europa League and the Conference Leag
 Action from the last 16 of the 36 Vegas Mixed Pairs as 16x champion Tom Cousins partners Mary Talbot, and two-time British Open winner Cole Bedford teams with Sammi Hogg.</desc>
     <icon src="https://iptv-epg.org/images/q-a7Gtf9wQrXEDXfHfTIk5ysvyseMZyNUQDKauMAT-vVyuY239q4N8azzY17y2W4lobDyGW3Jote8ETnTiOmZsN7T9QPxauIFDfI8_73VlxL0qVUNWZcF-QO2JeEGa7p1Fdm6wIjeohLJPg4ajjwAskDswlCQcvvPiTGxPA66B9ShFKzIhDgL47BOmaxmQizwyDIBiqxMBT9RjoVzSlIO2h0OkaomAf_aaQT4s87abeIKap9qKhX1d0YJNYmZHs75SpTQ4XdIxo9x60nGAb3hktCGht3qgPwpnGRjaxDYAlzqD74r0knDkcNz7sbqU4Z7kIppHNs" />
     <title lang="en">Ultimate Pool Mixed Pairs Cup</title>
-  </programme>
-  <programme start="20261205000000 +0000" stop="20261205003000 +0000" channel="TNTSports3.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Interview</category>
-    <date>2026</date>
-    <desc lang="en">S26 E48 — Episode 48
-The best bits from TNT Sports over the last week, including exclusive interviews, the best action and so much more.</desc>
-    <episode-num>S26 E48</episode-num>
-    <icon src="https://iptv-epg.org/images/_lLwyjiaG_0M5HMYd_1t-0LPQ-CJ51zii12ijQN-2NxNHsDuYIt_24NeHTGYIXMbGrK0KvXL62lxWQnGh1wyN8POD0VpWIYVfr5xIsaVqBt3QVIXXEyjjoD9uKNWUi-FnR-_X0jzx1QLsR1BQmLD-0ZAIxELpK03pPC_o4oPyegsh4mvmpuJQWKrO3mKFOfrvVOeGBPQntxNkaPuJEnBUkD4iDcQEsDscMEx_UUDRmBqzJfP2TKM_88xRMztmmRQNDIlNzTwCgVTqpdistxdHkXWvAkvmjU1bpzFMZnfOIPDdbEoJzwnIgWf2m2HlBoEDxARvFjr" />
-    <title lang="en">TNT Sports Reload</title>
   </programme>
   <programme start="20261205003000 +0000" stop="20261205013000 +0000" channel="TNTSports3.uk">
     <category lang="en">Sports</category>
@@ -25894,16 +25827,6 @@ The White Ferns and Bangladesh return to Saxton Oval in Nelson for the second of
     <icon src="https://iptv-epg.org/images/zdaGSXzzNMivQEJFyYJAFDHApLG2jbuwlXqYRaRdz1j5l5JeDXed_uZ0L012wLG_3gYmLq7WixjkDCKIvntWFYkC6_B4tkcUVQkovV2HdP8aP6qk00jNFrCBIM96K8NIHvlDkRdFVaLltb0mIzAsD_4UnnezJYemT0dkGp4PTjrs563kkQ8NRvWsw4i95NChmOpp00YdKTnH5Mc_H1go8DhGXBrl61rINpuqaPRkhvB-uEq3sDcLrIbJUqsXU8Oi5LMIpMZeCdtPsKQUEIjGCwXO06h6HgNwD5w_aXcJSiEyRYBYh5EkX-NJTxIIWLye9XOSyPX-" />
     <title lang="en">Women's International T20 Cricket</title>
     <live />
-  </programme>
-  <programme start="20261205000000 +0000" stop="20261205010000 +0000" channel="TNTSports4.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Mixed Martial Arts</category>
-    <date>2026</date>
-    <desc lang="en">S34 E6 — Episode 6
-In a heated grudge match sparked by a tryout injury, Team Bisping's Ilimbek Akylbek Uulu takes on Team Cormier's Sean Mora in the bantamweight quarter-finals.</desc>
-    <episode-num>S34 E6</episode-num>
-    <icon src="https://iptv-epg.org/images/s0ttSbEYuGk716Z9auD8ENVhZHVPzL8YJOLNfXPmYNfrX0qckClE5QftRZAGZrlmXYb1tqgko5FH_CMNOfUxRpRJRppA2aRbUHQNpEc-2M0IyGKczKQN49DjALfdYuxO8omdggx3fUIknaApKkigVZVfPyCC152CtUuGJdgf90q77Xjwn0u-xtO3eOfoyYjvuTyi_QUSOvRxzLBKX_h8HUTzN9Gk2_RJTOb_GpiIC3z-qjoC3hcgt6ABxtAFQC7JBLsQ7cuwcJ2o8tEtA4F8Wes-gPLlNX9AT-wVkwme8evZaVJGd22VJH9JSaFJfLlzwZg2csOk" />
-    <title lang="en">UFC The Ultimate Fighter</title>
   </programme>
   <programme start="20261205010000 +0000" stop="20261205020000 +0000" channel="TNTSports4.uk">
     <category lang="en">Sports</category>
@@ -27761,39 +27684,6 @@ A look back at the enthralling heavyweight rematch between Gabriel Gonzaga and r
     <display-name>DE - SPORTDIGITAL FUSSBALL</display-name>
     <icon src="https://iptv-epg.org/images/9gnkJxInoqhLyHK0YVlJY93xlwHmHMVurrsMYpWVJCLvCP-7wVhA_b1LJLNam703ZFK0VL2FjUwmolygsgK1RYixCDR8NTWJdkvjvnnIk26tovxjfQqtMwsOa7k_bg" />
   </channel>
-  <programme start="20261204172000 +0000" stop="20261204194000 +0000" channel="SPORTDIGITALFUSSBALL.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <desc lang="de">Al-Nassr - Al-Qadsiah, Saudi Pro League (14. Spieltag).</desc>
-    <title lang="de">LIVE Al-Nassr - Al-Qadsiah, Saudi Pro League (14. Spieltag)</title>
-    <live />
-  </programme>
-  <programme start="20261204194000 +0000" stop="20261204201000 +0000" channel="SPORTDIGITALFUSSBALL.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="de">Präsentiert werden die Fußball-Highlights der schottischen Spielklasse Scottish Premiership.</desc>
-    <icon src="https://iptv-epg.org/images/FmD51hcL4e-SPyM6vPn_zj9K8T20CMb_EPvRdwM_ta3F0bvR5tPAWFxvaupXZk_vq1vUz8kqbYqT5OUiGZAfMICyMmf_3SrW_XheSPeuP-ZSdwOEpHrsXoX6p1BSpOSrAnpKst20wZo7_9cCLWM2yHsneAgmNwE" />
-    <title lang="de">scooore Schottland! Alle Tore, Highlights Scottish Premiership (16. Spieltag)</title>
-  </programme>
-  <programme start="20261204201000 +0000" stop="20261204221500 +0000" channel="SPORTDIGITALFUSSBALL.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="de">Aus dem Estádio José Alvalade in Lissabon, Portugal.</desc>
-    <icon src="https://iptv-epg.org/images/YPnAO0gTJf2SQ_iibkOeQFGAbCw-FCqBUnwZ4Zh8N8ETBBIBcWALmadDrO7aQEPBzxLQA6gils26au1DP75Otl2mwZcCclh1n0heF_bdl6CdWyCZoSZEd8HggNzLtFGWk_AbUZBkd1Le1IZEwiAMn4r9L0YMEV0" />
-    <title lang="de">LIVE Sporting Lissabon - Maritimo Funchal, Primeira Liga (13. Spieltag)</title>
-    <live />
-  </programme>
-  <programme start="20261204221500 +0000" stop="20261205003000 +0000" channel="SPORTDIGITALFUSSBALL.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="de">Palmeiras vs. Estudiantes
-Aus dem Estadio Centenario in Montevideo, Uruguay.</desc>
-    <icon src="https://iptv-epg.org/images/Sn9Y7IDaK8aBQkFhfzGRZGhwq8I6xIC7fib93UlTPaAq2GK8B3yHWE5AuZx3xDCXAv2zshYDC_n7ClGLotOtEys8IV-CVN5xiya6i2PgDphxebKa8TkG4Q0MwC4qTp1cj1rZGKBqYfmAM5HyP4MInz_Che2L0ZY" />
-    <title lang="de">Palmeiras (BRA) - Estudiantes (ARG), CONMEBOL Libertadores (Finale)</title>
-  </programme>
   <programme start="20261205003000 +0000" stop="20261205024500 +0000" channel="SPORTDIGITALFUSSBALL.de">
     <category lang="de">Sport</category>
     <category>Sports</category>
@@ -28809,14 +28699,6 @@ Aus dem Stadion Wojska Polskiego in Warschau, Polen.</desc>
     <display-name>ES - DAZN LaLiga</display-name>
     <icon src="https://iptv-epg.org/images/qMQtAIGQoLsWjo5ZU0KtnUnlifl0E0u_qaLs8fhNO8KKha0byvQNw-iVMPFyh5G3cGD2j544pdYxR6qtj9wY5ts3hiW1jghcaejBB75Ri_zkHA" />
   </channel>
-  <programme start="20261204170000 +0000" stop="20261204210000 +0000" channel="DAZNLaLiga2.es">
-    <desc lang="es">DAZN LaLiga 2.</desc>
-    <title lang="es">DAZN LaLiga 2</title>
-  </programme>
-  <programme start="20261204210000 +0000" stop="20261205010000 +0000" channel="DAZNLaLiga2.es">
-    <desc lang="es">DAZN LaLiga 2.</desc>
-    <title lang="es">DAZN LaLiga 2</title>
-  </programme>
   <programme start="20261205010000 +0000" stop="20261205050000 +0000" channel="DAZNLaLiga2.es">
     <desc lang="es">DAZN LaLiga 2.</desc>
     <title lang="es">DAZN LaLiga 2</title>
@@ -28960,57 +28842,6 @@ Aus dem Stadion Wojska Polskiego in Warschau, Polen.</desc>
   <programme start="20261210210000 +0000" stop="20261211010000 +0000" channel="DAZNLaLiga2.es">
     <desc lang="es">DAZN LaLiga 2.</desc>
     <title lang="es">DAZN LaLiga 2</title>
-  </programme>
-  <programme start="20261204163400 +0000" stop="20261204170500 +0000" channel="DAZN1.es">
-    <category lang="es">Documentales</category>
-    <date>2022</date>
-    <desc lang="es">Cesc Fábregas vive su última etapa de futbolista disfrutando en el Como 1907 italiano. Allí ha repasado su carrera deportiva con DAZN.</desc>
-    <icon src="https://iptv-epg.org/images/IddMS2PxLOq-wzXNOGfD9JYswctmRdTSgSkiWUuZRG_JbFbup5B-ZaRCSPjGNxADPRdsenSBzawZSL13gj7BjzPm-FivpwDLK8urMDsrPfCEHNFM" />
-    <title lang="es">Cesc Fábregas, el último sueño</title>
-  </programme>
-  <programme start="20261204170500 +0000" stop="20261204185200 +0000" channel="DAZN1.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">El Como de Fábregas recibe a la Cremonese con el objetivo de volver a unos cuartos de final de la Copa de Italia.</desc>
-    <icon src="https://iptv-epg.org/images/m-d26KWsrmmGBm4jF2YSKOSRluyOcvotPNYW04fLAqFnWSpWDdarwax8DCBIGULkjPYge6ciLuxWuJech1hEAIdaIE60ADEYG0bjzbNU57LjKNEn" />
-    <title lang="es">Copa de Italia (T26/27): Como - Cremonese</title>
-  </programme>
-  <programme start="20261204185200 +0000" stop="20261204190600 +0000" channel="DAZN1.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <date>2026</date>
-    <desc lang="es">Mikel Arteta
-Entrevista a Mikel Arteta, técnico del Arsenal que ha vuelto a ilusionar a la afición 'gunner' y  promete hacer grandes cosas en el conjunto del norte de Londres.</desc>
-    <icon src="https://iptv-epg.org/images/vlbfHTMJNO_Mh1_UwwDOhV91y_kJsk5T_nM4_OhUyiNnqoluLc7Ax0G77BLK3LQ8jKBrwI0_rd5685ppClEnNhMl5YcPJht2LLm_MZE7VLvKkjvI" />
-    <title lang="es">Premier Corner by Guiness 0,0</title>
-  </programme>
-  <programme start="20261204190600 +0000" stop="20261204210100 +0000" channel="DAZN1.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">El Arsenal, líder y con pleno de victorias en casa, pone a prueba a un Manchester City que llega a seis puntos de sus rivales después de cuatro partidos de liga sin victoria.</desc>
-    <title lang="es">Premier League (T26/27): Arsenal - Manchester City</title>
-  </programme>
-  <programme start="20261204210100 +0000" stop="20261204212400 +0000" channel="DAZN1.es">
-    <category lang="es">Entretenimiento</category>
-    <date>2026</date>
-    <desc lang="es">Pedro Rodríguez, la grandeza no entiende de escenarios
-Pedrito, campeón del Mundo en 2010 y leyenda del FC Barcelona, repasa su carrera deportiva tras anunciar la retirada.</desc>
-    <icon src="https://iptv-epg.org/images/vlbfHTMJNO_Mh1_UwwDOhV91y_kJsk5T_nM4_OhUyiNnqoluLc7Ax0G77BLK3LQ8jKBrwI0_rd5685ppClEnNhMl5YcPJht2LLm_MZE7VLvKkjvI" />
-    <title lang="es">Premier Corner by Guiness 0,0: Pedrito</title>
-  </programme>
-  <programme start="20261204212400 +0000" stop="20261204231900 +0000" channel="DAZN1.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">Liverpool recibe al Chelsea en la jornada 36 de la Premier League 2025/26. En Anfield, clásico de alto voltaje entre dos gigantes que buscan cerrar la temporada con protagonismo en un duelo cargado de historia y exigencia.</desc>
-    <icon src="https://iptv-epg.org/images/O3flOqgVXoIqCRwscq0UMCXMNQaydG3yi3e3BFXUoWmu6bMHmqzLm9eTZRwmI_IeUtitylF7mboj0A5GHsSZZ_IftbsGW6G_xTAUL9Ay773YE40Z" />
-    <title lang="es">Premier League (T25/26): Liverpool - Chelsea</title>
-  </programme>
-  <programme start="20261204231900 +0000" stop="20261205040000 +0000" channel="DAZN1.es">
-    <category lang="es">Documentales</category>
-    <date>2026</date>
-    <desc lang="es">A través de su círculo más íntimo, "Mandarinas" repasa los hitos más importantes de la carrera de Sergio Llull y revela historias inéditas sobre las decisiones que han marcado su vida y su juego. Un documental producido por acb que narra la historia de una de las leyendas del baloncesto español.</desc>
-    <icon src="https://iptv-epg.org/images/m-d26KWsrmmGBm4jF2YSKOSRluyOcvotPNYW04fLAqFnWSpWDdarwax8DCBIGULkjPYge6ciLuxWuJech1hEAIdaIE60ADEYG0bjzbNU57LjKNEn" />
-    <title lang="es">Mandarinas, la historia de Sergio Llull</title>
   </programme>
   <programme start="20261205040000 +0000" stop="20261205080000 +0000" channel="DAZN1.es">
     <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
@@ -29551,14 +29382,6 @@ Nos ponemos al día con Juan Mata en Australia, donde la exestrella de la Premie
     <icon src="https://iptv-epg.org/images/Ib2iCmd91SvzBvrgxje1S4ZOg2vUv7MQN6TVJ17mDwg5eS4ezvoRAD3tGDwoyaZuqPGyLt-AwbIQsDz95bLOeb5tOeGxcpNt-iTlezTgBPw8qGyX" />
     <title lang="es">Ronaldo: el fenómeno</title>
   </programme>
-  <programme start="20261204162800 +0000" stop="20261204202800 +0000" channel="DAZN2.es">
-    <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
-    <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
-  <programme start="20261204202800 +0000" stop="20261205004500 +0000" channel="DAZN2.es">
-    <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
-    <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
   <programme start="20261205004500 +0000" stop="20261205044500 +0000" channel="DAZN2.es">
     <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
     <title lang="es">Disfruta de DAZN en Movistar Plus</title>
@@ -29787,10 +29610,6 @@ El aspirante británico al título de peso wélter, Conah Walker, regresa a Wolv
     <title lang="es">NFL (T26/27): New England Patriots - Minnesota Vikings</title>
     <live />
   </programme>
-  <programme start="20261204210000 +0000" stop="20261205013800 +0000" channel="DAZN3.es">
-    <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
-    <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
   <programme start="20261205013800 +0000" stop="20261205053800 +0000" channel="DAZN3.es">
     <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
     <title lang="es">Disfruta de DAZN en Movistar Plus</title>
@@ -29951,18 +29770,6 @@ Las Iberian Supercars echan el cierre a la temporada en el circuito de Estoril.<
     <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
     <title lang="es">Disfruta de DAZN en Movistar Plus</title>
   </programme>
-  <programme start="20261204170000 +0000" stop="20261204210000 +0000" channel="DAZN4.es">
-    <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
-    <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
-  <programme start="20261204210000 +0000" stop="20261205000000 +0000" channel="DAZN4.es">
-    <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
-    <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
-  <programme start="20261205000000 +0000" stop="20261205040000 +0000" channel="DAZN4.es">
-    <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
-    <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
   <programme start="20261205040000 +0000" stop="20261205080000 +0000" channel="DAZN4.es">
     <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
     <title lang="es">Disfruta de DAZN en Movistar Plus</title>
@@ -30110,64 +29917,6 @@ Las Iberian Supercars echan el cierre a la temporada en el circuito de Estoril.<
   <programme start="20261210210000 +0000" stop="20261211010000 +0000" channel="DAZN4.es">
     <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
     <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
-  <programme start="20261204180000 +0000" stop="20261204200000 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
-    <icon src="https://iptv-epg.org/images/FF945Tm--zRjg7m7i34WacStQIvDpaz1BupQqZQTb6j55OPCNhX7cRO02ty1aFlnB4BpGvCJqJkG2HgY2sGX4-am-QPXexIKCZn4_Yb7CEzD9h_c" />
-    <title lang="es">LALIGA EA SPORTS (T26/27): FC Barcelona - Atlético de Madrid</title>
-    <live />
-  </programme>
-  <programme start="20261204200000 +0000" stop="20261204213000 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <date>2026</date>
-    <desc lang="es">Programa 49
-Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.</desc>
-    <icon src="https://iptv-epg.org/images/-5Dz8BgW6zVTWtHVzXU40P4Tnk2Wj_ix18v9kq_Ss0fBvxjEwg7v0PgeD981iS6ZMw0cxiEwN-uO7ZsTBNooy25GeX2SQY-zXD4AAk8UufKtzagV" />
-    <title lang="es">Trending (T26/27)</title>
-    <live />
-  </programme>
-  <programme start="20261204213000 +0000" stop="20261204220000 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Entretenimiento</category>
-    <date>2026</date>
-    <desc lang="es">Pedro Rodríguez, la grandeza no entiende de escenarios
-Pedrito, campeón del Mundo en 2010 y leyenda del FC Barcelona, repasa su carrera deportiva tras anunciar la retirada.</desc>
-    <icon src="https://iptv-epg.org/images/vlbfHTMJNO_Mh1_UwwDOhV91y_kJsk5T_nM4_OhUyiNnqoluLc7Ax0G77BLK3LQ8jKBrwI0_rd5685ppClEnNhMl5YcPJht2LLm_MZE7VLvKkjvI" />
-    <title lang="es">Premier Corner by Guiness 0,0: Pedrito</title>
-  </programme>
-  <programme start="20261204220000 +0000" stop="20261204233000 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <date>2026</date>
-    <desc lang="es">S2 — Programa 16
-Un vistazo a la actualidad futbolística del fin de semana desde un tono desenfadado, cercano a los aficionados y donde el humor está muy presente.</desc>
-    <episode-num>S2</episode-num>
-    <icon src="https://iptv-epg.org/images/m-d26KWsrmmGBm4jF2YSKOSRluyOcvotPNYW04fLAqFnWSpWDdarwax8DCBIGULkjPYge6ciLuxWuJech1hEAIdaIE60ADEYG0bjzbNU57LjKNEn" />
-    <title lang="es">La Dazoneta</title>
-    <live />
-  </programme>
-  <programme start="20261204233000 +0000" stop="20261204234500 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">Resumen con lo más destacado de cada uno de los partidos de Primera División.</desc>
-    <icon src="https://iptv-epg.org/images/m-d26KWsrmmGBm4jF2YSKOSRluyOcvotPNYW04fLAqFnWSpWDdarwax8DCBIGULkjPYge6ciLuxWuJech1hEAIdaIE60ADEYG0bjzbNU57LjKNEn" />
-    <title lang="es">Resúmenes DAZN LaLiga EA Sports (T26/27): Alavés - Espanyol</title>
-  </programme>
-  <programme start="20261204234500 +0000" stop="20261205000000 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <date>2026</date>
-    <desc lang="es">S1 — Antony
-Jugadores de primer nivel muestran sus habilidades con el balón.</desc>
-    <episode-num>S1</episode-num>
-    <icon src="https://iptv-epg.org/images/GRKsGSMkATf9uj3dspbcbjbsjutDTaXaxpM2KgpssUxZpGJCVgbCYctNeQ8MOYGK13e2Zw3IhtHN5_O8ziv6bAJ5IRIS8l_gRYibkFofe4hpgIBP" />
-    <title lang="es">Masterclass</title>
-  </programme>
-  <programme start="20261205000000 +0000" stop="20261205040000 +0000" channel="DAZNLaLiga.es">
-    <desc lang="es">DAZN LaLiga.</desc>
-    <title lang="es">DAZN LaLiga</title>
   </programme>
   <programme start="20261205040000 +0000" stop="20261205080000 +0000" channel="DAZNLaLiga.es">
     <desc lang="es">DAZN LaLiga.</desc>
@@ -31190,36 +30939,6 @@ Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo do
     <display-name>PL - Polsat Sport Premium 2</display-name>
     <icon src="https://iptv-epg.org/images/6MjJoJG_KiMIImKGEzEgUH_s6kM3xIglJNoD3b5rv6fwhxM7KMA25zf5N6KyhqUT-QDkTt9u-X1l2EROrM1eEz3Tptzu1BhKu7x_UiJ7MgT5Ifx4Jp9cSAVfZqA" />
   </channel>
-  <programme start="20261204172500 +0000" stop="20261204195500 +0000" channel="PolsatSportPremium1.pl">
-    <category lang="pl">piłka nożna</category>
-    <category lang="pl">Sports</category>
-    <desc lang="pl">Piłka nożna: Liga saudyjska - mecz: Al-Nassr FC - Al-Qadsiah FC.</desc>
-    <icon src="https://iptv-epg.org/images/_v7Xjq_cjOaIM7u0W_fl_U43OksJgLYj_tIexPVa3SNfjaejilUqnKq7eTyxXeCVANFc4EQOQUdVU7QbYhPK7J1DiPkLVSEJbkljn5rLaw" />
-    <title lang="pl">Piłka nożna: Liga saudyjska - mecz: Al-Nassr FC - Al-Qadsiah FC</title>
-    <live />
-  </programme>
-  <programme start="20261204195500 +0000" stop="20261204220000 +0000" channel="PolsatSportPremium1.pl">
-    <category lang="pl">piłka nożna</category>
-    <category lang="pl">Sports</category>
-    <desc lang="pl">Piłka nożna kobiet - mecz towarzyski: Hiszpania - Wenezuela.</desc>
-    <icon src="https://iptv-epg.org/images/p-t_B1wh-_gDb1DMApUxh15T_MAYKfDl9OFPecZoyVLRdfGlErmxGq-QNvdSSbjUKvYkUEsr8moS2RA1kLSvRCKMcGOTmdusedgN9eHpVQ" />
-    <title lang="pl">Piłka nożna kobiet - mecz towarzyski: Hiszpania - Wenezuela</title>
-    <live />
-  </programme>
-  <programme start="20261204220000 +0000" stop="20261204233000 +0000" channel="PolsatSportPremium1.pl">
-    <category lang="pl">piłka nożna</category>
-    <category lang="pl">Sports</category>
-    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
-    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
-    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
-  </programme>
-  <programme start="20261204233000 +0000" stop="20261205010000 +0000" channel="PolsatSportPremium1.pl">
-    <category lang="pl">piłka nożna</category>
-    <category lang="pl">Sports</category>
-    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
-    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
-    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
-  </programme>
   <programme start="20261205010000 +0000" stop="20261205023000 +0000" channel="PolsatSportPremium1.pl">
     <category lang="pl">piłka nożna</category>
     <category lang="pl">Sports</category>
@@ -31901,42 +31620,6 @@ Twórcy programu przypominają finałowe mecze rozgrywek Ligi Europy. W każdym 
     <icon src="https://iptv-epg.org/images/ahUdNCR3kbfFm_1gW3n7ZJZ4iIggX5Av1L7jZaWZVkygcW98XnxF9tLKGS1Qbl360tGHi79R3C5DOw9nMf6hafPWYwXqoZ3RvFo0Eo_Ugw" />
     <title lang="pl">Magazyn Ligi Europy UEFA</title>
     <live />
-  </programme>
-  <programme start="20261204163000 +0000" stop="20261204180000 +0000" channel="PolsatSportPremium2.pl">
-    <category lang="pl">piłka nożna</category>
-    <category lang="pl">Sports</category>
-    <desc lang="pl">Od zaskakującej porażki 1:2 z Hajdukiem Split rozpoczęli swoje występy w Lidze Konferencji UEFA piłkarze AFC Ajaxu Amsterdam. Jeśli nie poradzili sobie z przeciętnymi Chorwatami, to jak zaprezentują się na tle solidnej Atalanty BC? Kibice z Amsterdamu są pełni obaw.</desc>
-    <icon src="https://iptv-epg.org/images/i4OU0JWXkLDM4jTaEBEzJ3WCSdeF6UCHhZmj-9VUfzUPVvhecjbYH8uIv6uq_e2A9mzoUaOEGHLjAFG-dP18m2fIfwcsV85FFERhchIWLw" />
-    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - mecz: AFC Ajax Amsterdam - Atalanta BC</title>
-  </programme>
-  <programme start="20261204180000 +0000" stop="20261204194000 +0000" channel="PolsatSportPremium2.pl">
-    <category lang="pl">piłka nożna</category>
-    <category lang="pl">Sports</category>
-    <desc lang="pl">Na inaugurację zmagań w fazie ligowej Ligi Konferencji UEFA FK Jablonec po ambitnej walce uległ 2:3 Freiburgowi. W drugiej kolejce Czechów czeka jeszcze trudniejszy pojedynek. Zmierzą się z Brighton &amp; Hove Albion FC, które na inaugurację rozbiło Żalgiris Kowno.</desc>
-    <icon src="https://iptv-epg.org/images/6_qMRu_0uxTQE2LE00tO7rfvuqPns45SbpL09L84fF2sIY9Nr6dVe1QrH_0b3ATr5AKkWnd-vQQ7GVvVWPMTw6gMrPVwfaIqpR6u9MPwAQ" />
-    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - mecz: FK Jablonec - Brighton &amp; Hove Albion FC</title>
-  </programme>
-  <programme start="20261204194000 +0000" stop="20261204220000 +0000" channel="PolsatSportPremium2.pl">
-    <category lang="pl">piłka nożna</category>
-    <category lang="pl">Sports</category>
-    <desc lang="pl">Po słabszym początku sezonu Bologna nabrała wiatru w żagle i odniosła kilka cennych zwycięstw, m.in. z Milanem. Zobaczymy, czy podopiecznych Raffaele Palladino stać będzie na pokonanie rozpędzonej Romy.</desc>
-    <icon src="https://iptv-epg.org/images/z_yNoFywClXZejOTE6LuZxTdpDlf5i4PSHUDpjWm-CPbI4Dz82er1AoYd4LUxZjxjXJ5L19Qx-TO4zq47AYcYUf6io7exsbE02iXhCWc2w" />
-    <title lang="pl">Piłka nożna: Liga włoska - mecz: Bologna FC - AS Roma</title>
-    <live />
-  </programme>
-  <programme start="20261204220000 +0000" stop="20261204233000 +0000" channel="PolsatSportPremium2.pl">
-    <category lang="pl">piłka nożna</category>
-    <category lang="pl">Sports</category>
-    <desc lang="pl">Viktoria Pilzno w poprzedniej kolejce odniosła pierwsze zwycięstwo w fazie ligowej, a bramkę na wagę trzech punktów zdobył Prince Adu. Przed czeskim zespołem wymagające zadanie. Podejmą Benfikę Lizbona, która ma na koncie komplet wygranych.</desc>
-    <icon src="https://iptv-epg.org/images/4nRvZZSTdOwuZohh2Pma1XPRYSO0CfobqPqSFGyKE0_3PEw1w5zOzFyEWp6s9tbr8lWx4yrBn8GmDNruDd2G2aQMhlJh2kodxldm3cRzLw" />
-    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: FC Viktoria Pilzno - SL Benfica</title>
-  </programme>
-  <programme start="20261204233000 +0000" stop="20261205010000 +0000" channel="PolsatSportPremium2.pl">
-    <category lang="pl">piłka nożna</category>
-    <category lang="pl">Sports</category>
-    <desc lang="pl">Przy wsparciu własnych trybun Red Bull Salzburg będzie chciał wygrać i zwiększyć swoje szanse na awans do kolejnej rundy. Ich rywal, Ararat-Armenia, znajduje się na dnie tabeli. Drużyna nie zdobyła jeszcze ani jednego punktu w rozgrywkach.</desc>
-    <icon src="https://iptv-epg.org/images/dddGc13h2iOpPjR_wqX9tOY4DS22EH-lyBX8XogooIm-VzLKZxAsc3UmMIQ8cyVNoomcnt7BwaIFqSD8nKshpB-fr0kHHPqLSWVK0_IhSg" />
-    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: FC Salzburg - FC Ararat-Armenia</title>
   </programme>
   <programme start="20261205010000 +0000" stop="20261205023000 +0000" channel="PolsatSportPremium2.pl">
     <category lang="pl">piłka nożna</category>
@@ -32644,31 +32327,6 @@ Archiwum Ligi Konferencji UEFA.</desc>
     <display-name>IL - ספורט 4 HD</display-name>
     <icon src="" />
   </channel>
-  <programme start="20261204175500 +0000" stop="20261204181500 +0000" channel="5SPORT4K.il">
-    <desc lang="he">שידור חוזר: כדורגל. הפועל חיפה נגד עירוני טבריה, גביע הטוטו, מחזור 2.</desc>
-    <icon src="https://iptv-epg.org/images/6cbOZaUgg6xTZpLD4YcK0pbQwktw4sU3bTH_ppL-wsLTUwYw9lZ_V0-hCUrDmz-zMq99QSTI-EYzF2lhJIps1zC-GredD4TA5OcuoJA" />
-    <title lang="he">ה. חיפה - ע. טבריה</title>
-  </programme>
-  <programme start="20261204181500 +0000" stop="20261204204500 +0000" channel="5SPORT4K.il">
-    <desc lang="he">שידור חוזר: מירוצים. פורמולה 1, גרנד פרי קטאר 2026: המירוץ.</desc>
-    <icon src="https://iptv-epg.org/images/SF90fVj0LXtQXFnc0UG0HSBbAedazKweegFhI9M_WSIXK6vTiZyCtr0YDfPMOldQgkeaNkaZAah1bLaD-fdNT6ysVX-KUn7jpfkLgBQ" />
-    <title lang="he">פורמולה 1</title>
-  </programme>
-  <programme start="20261204204500 +0000" stop="20261204231000 +0000" channel="5SPORT4K.il">
-    <desc lang="he">שידור חוזר: מירוצים. פורמולה 1, גרנד פרי קטאר 2026: המירוץ.</desc>
-    <icon src="https://iptv-epg.org/images/SF90fVj0LXtQXFnc0UG0HSBbAedazKweegFhI9M_WSIXK6vTiZyCtr0YDfPMOldQgkeaNkaZAah1bLaD-fdNT6ysVX-KUn7jpfkLgBQ" />
-    <title lang="he">פורמולה 1</title>
-  </programme>
-  <programme start="20261204231000 +0000" stop="20261204235000 +0000" channel="5SPORT4K.il">
-    <desc lang="he">שידור חוזר: כדורגל. הפועל פתח תקווה נגד מכבי פתח תקווה, גביע הטוטו, מחזור 1.</desc>
-    <icon src="https://iptv-epg.org/images/6cbOZaUgg6xTZpLD4YcK0pbQwktw4sU3bTH_ppL-wsLTUwYw9lZ_V0-hCUrDmz-zMq99QSTI-EYzF2lhJIps1zC-GredD4TA5OcuoJA" />
-    <title lang="he">ה. פ''ת - מ. פ''ת</title>
-  </programme>
-  <programme start="20261204235000 +0000" stop="20261205003500 +0000" channel="5SPORT4K.il">
-    <desc lang="he">שידור חוזר: כדורגל. הפועל חיפה נגד עירוני טבריה, גביע הטוטו, מחזור 2.</desc>
-    <icon src="https://iptv-epg.org/images/6cbOZaUgg6xTZpLD4YcK0pbQwktw4sU3bTH_ppL-wsLTUwYw9lZ_V0-hCUrDmz-zMq99QSTI-EYzF2lhJIps1zC-GredD4TA5OcuoJA" />
-    <title lang="he">ה. חיפה - ע. טבריה</title>
-  </programme>
   <programme start="20261205003500 +0000" stop="20261205030000 +0000" channel="5SPORT4K.il">
     <desc lang="he">שידור חוזר: מירוצים. פורמולה 1, גרנד פרי קטאר 2026: המירוץ.</desc>
     <icon src="https://iptv-epg.org/images/SF90fVj0LXtQXFnc0UG0HSBbAedazKweegFhI9M_WSIXK6vTiZyCtr0YDfPMOldQgkeaNkaZAah1bLaD-fdNT6ysVX-KUn7jpfkLgBQ" />
@@ -32768,36 +32426,6 @@ Archiwum Ligi Konferencji UEFA.</desc>
     <desc lang="he">שידור חוזר: כדורגל. הפועל חיפה נגד עירוני טבריה, גביע הטוטו, מחזור 2.</desc>
     <icon src="https://iptv-epg.org/images/6cbOZaUgg6xTZpLD4YcK0pbQwktw4sU3bTH_ppL-wsLTUwYw9lZ_V0-hCUrDmz-zMq99QSTI-EYzF2lhJIps1zC-GredD4TA5OcuoJA" />
     <title lang="he">ה. חיפה - ע. טבריה</title>
-  </programme>
-  <programme start="20261204162000 +0000" stop="20261204165000 +0000" channel="ספורט4HD.il">
-    <desc lang="he">כדורגל. לקראת משחקי המחזור ה-12 בליגה הגרמנית.</desc>
-    <icon src="https://iptv-epg.org/images/6LbGvbwa7r9bX4mCutlbgvMIWJui8crkisx3fJUfDQvwXmOCp2WsdNKDos5ndjXbl8yvQ6jqYc1KGCTjSxYnmK-33OBX-JXhqbOVwGE" />
-    <title lang="he">לקראת המחזור בליגה הגרמנית</title>
-  </programme>
-  <programme start="20261204165000 +0000" stop="20261204184000 +0000" channel="ספורט4HD.il">
-    <desc lang="he">שידור ישיר: כדורגל. אוסטריה - קרואטיה, יורו כדוריד (נשים) 2026, בית 3, מחזור 4.</desc>
-    <icon src="https://iptv-epg.org/images/6LbGvbwa7r9bX4mCutlbgvMIWJui8crkisx3fJUfDQvwXmOCp2WsdNKDos5ndjXbl8yvQ6jqYc1KGCTjSxYnmK-33OBX-JXhqbOVwGE" />
-    <title lang="he">ישיר! יורו כדוריד (נשים) 2026</title>
-  </programme>
-  <programme start="20261204184000 +0000" stop="20261204192000 +0000" channel="ספורט4HD.il">
-    <desc lang="he">מגזין הליגה האיטלקית עם הכתבות, הראיונות וכל מה שצריך לדעת במהלך עונת 2026/27.</desc>
-    <icon src="https://iptv-epg.org/images/6LbGvbwa7r9bX4mCutlbgvMIWJui8crkisx3fJUfDQvwXmOCp2WsdNKDos5ndjXbl8yvQ6jqYc1KGCTjSxYnmK-33OBX-JXhqbOVwGE" />
-    <title lang="he">סיפורי הליגה האיטלקית</title>
-  </programme>
-  <programme start="20261204192000 +0000" stop="20261204211000 +0000" channel="ספורט4HD.il">
-    <desc lang="he">שידור ישיר: כדורגל. הולנד - צ'כיה, יורו כדוריד (נשים) 2026, בית 4, מחזור 1.</desc>
-    <icon src="https://iptv-epg.org/images/6LbGvbwa7r9bX4mCutlbgvMIWJui8crkisx3fJUfDQvwXmOCp2WsdNKDos5ndjXbl8yvQ6jqYc1KGCTjSxYnmK-33OBX-JXhqbOVwGE" />
-    <title lang="he">ישיר! יורו כדוריד (נשים) 2026</title>
-  </programme>
-  <programme start="20261204211000 +0000" stop="20261204213000 +0000" channel="ספורט4HD.il">
-    <desc lang="he">שידור חוזר: כדורגל. שליח ספורט 1 באנגליה, ניב דברת, פוגש את עמנואל פטי לשיחה על הקריירה המפוארת, הרגעים הבלתי נשכחים בארסנל ועל מצב הקבוצה היום.</desc>
-    <icon src="https://iptv-epg.org/images/6LbGvbwa7r9bX4mCutlbgvMIWJui8crkisx3fJUfDQvwXmOCp2WsdNKDos5ndjXbl8yvQ6jqYc1KGCTjSxYnmK-33OBX-JXhqbOVwGE" />
-    <title lang="he">ראיון מיוחד עם עמנואל פטי</title>
-  </programme>
-  <programme start="20261204213000 +0000" stop="20261204232000 +0000" channel="ספורט4HD.il">
-    <desc lang="he">שידור חוזר: כדורגל. הפועל באר שבע - בני סכנין, ליגת ווינר, מחזור 12, עונת 2026/27. אחרי התבוסה לנתניה, האדומים ינסו להתאושש מול הקבוצה העיקשת של אבוקסיס. שדר: מוטי חביב, פרשן: אלון חרזי.</desc>
-    <icon src="https://iptv-epg.org/images/6LbGvbwa7r9bX4mCutlbgvMIWJui8crkisx3fJUfDQvwXmOCp2WsdNKDos5ndjXbl8yvQ6jqYc1KGCTjSxYnmK-33OBX-JXhqbOVwGE" />
-    <title lang="he">ה. ב''ש - בני סכנין</title>
   </programme>
   <programme start="20261205001000 +0000" stop="20261205003000 +0000" channel="ספורט4HD.il">
     <desc lang="he">שידור חוזר: כדורגל. אסטון וילה - קריסטל פאלאס, הליגה האנגלית, מחזור 14, עונת 2026/27. פאלאס של חלאילי מנסה להיחלץ מתחת לקו האדום ופוגשת את וילה שרוצה צמרת.</desc>
