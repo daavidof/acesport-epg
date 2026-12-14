@@ -23,14 +23,6 @@
     <display-name>NL - Ziggo Sport 6</display-name>
     <icon src="https://iptv-epg.org/images/PR_s_DRdQGU2ryeVqnlFbz1mWkY8CHnsA8J5E1McR9hP5moOQp3Dzgl6YkNrrayKiRZR7RykJrrM83dcDh66vg6p_FZzIbnJfW1ovKcXN8uYSbPzwE7FDzw" />
   </channel>
-  <programme start="20261213000000 +0000" stop="20261213010000 +0000" channel="ESPN.nl">
-    <category lang="nl">Sport</category>
-    <category lang="nl">American Football</category>
-    <category>Sports</category>
-    <desc lang="nl">Verslag van de Heisman Trophy Presentation.</desc>
-    <icon src="https://iptv-epg.org/images/CBGa55jAD0tw4i-zU7w58yvKfdyBL8e_Aibl62ckUyU6fQwV68G7GnzNHM9wm0q1DzJ_7wcYGrm2_7HQeuEImHCkkhf59mGsRJmjTKtvW1zhtNLlBrB1OpA0zjlHkTsJ--jllcoH6YXwn9P-pP4N3NgHRX0QUuAl5p4xZUhotZYE4OJQuOkVs7OK6gNrBJ9ER65HXm-lcIzbwenh-Avu0v2w42gK8TSie2ML_z4dP3wpRzP8b5RZD8PS3UBaqFo211tV4QzSfZcz8jA5Yb57Y1J66jYZNBbonKkX6uMkcD7dr4WnwqpWJnSXzlpXDGZr" />
-    <title lang="nl">Heisman Trophy Presentation</title>
-  </programme>
   <programme start="20261213010000 +0000" stop="20261213013000 +0000" channel="ESPN.nl">
     <category lang="nl">Sport</category>
     <category lang="nl">Basketbal</category>
@@ -14148,16 +14140,6 @@ Coverage of the LALIGA season.</desc>
     <icon src="https://iptv-epg.org/images/yVVaDlNY9RCgz_BSoUoGcfocQhpE_Ly5UH5EobffcBQlhhk7wvJq--h-yvviAQarwt2NG-sSt4ozLZSqPL38oSqynEre2Ze9cOgcKCMNqmmRzj1FAQJLHn0Q6eqdnJnBAmdv6USA3esuVFSaUkZ_IWNbYLps1OP7LL0NW5kAVD-79Oin3wrFF3_00G7o6aLy7oKoWRQBq46goVVII0Mm6VAd8jbc5I99OlvKZkVuJnjVT8VjyNab7P3bNFy3ojUDelQJUUIH1iJWerqGHevmTsaykiBOk_sHGw6cHiId_pRSCFVHAbFxvHAZJObTBLG0vHdFeVis" />
     <title lang="en">LaLiga</title>
   </programme>
-  <programme start="20261213000000 +0000" stop="20261213030000 +0000" channel="PremierSports2.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Ice Hockey</category>
-    <date>2026</date>
-    <desc lang="en">Edmonton Oilers at Ottawa Senators
-The Ottawa Senators and the Edmonton Oilers face off in this NHL regular season clash from Canadian Tire Centre.</desc>
-    <icon src="https://iptv-epg.org/images/6ETBw_xQ2wUSnr_2XrIc5KCP3qrRHDgOzEhP5hftP0lv-Evbb6vKceTPufSWYP7zY0l-3KStypUr4JUCsacgM1pc8MA-Kj1ssDH8t4Hjz6spidEguUhoFqy6OLPeLOoYz0EjOwyvvJ_8LBDTNpHT3Za7fvoo2qA1le1bCh8eQAztekoz1L6V8WPqMPN-FuuhFK_UuRJcLZzGu1b9OzOfPvStDnZxuLATCsWwTU4vH3f5ii7pCQyhKd6xYzN6DW5iBbYxR8xhQf2ID9LQ2Rj8PW4YBAci0pTQ7yYyLIx19EYWiYuXP6YhT8_iRmElyoJM4Yv-Et4T" />
-    <title lang="en">NHL Hockey</title>
-    <live />
-  </programme>
   <programme start="20261213030000 +0000" stop="20261213033000 +0000" channel="PremierSports2.uk">
     <category lang="en">Sports</category>
     <category lang="en">Documentary</category>
@@ -15384,15 +15366,6 @@ Stanley Cup champion Robyn Regehr returns to the country of his birth to help th
     <episode-num>E28</episode-num>
     <icon src="https://iptv-epg.org/images/OZWB93CG08bLN7UMoMromOtEyTA_FNDOZHv0vUlNN9Jng6TzXb-DUeY0adpHXARfPjRNryXN7I9SPSgqQZIsoTzomvJMEh2XA5Vss1Lev46OriRvSS4nTfwRUgFLeKDJDF0GE1mQDNHbTn54w5SNKfKMP9tkxfxJ47nreR4X8saj0EWb8VS1ZWBAuASlY7X0R8bx6KamAtd2e8pbUALLbzRjzSDJSI4c8kjhiqaF1MEtEElVjn3Yzi5bvODJBk8KEg0OsEAcxiQsv7HZqOtRirnNxCQFaCeygIeryotrutN-Kv5nW2AX0KjidpRAmJZVevrlYmnJ" />
     <title lang="en">This is Hockey</title>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213001500 +0000" channel="SkySportsFootball.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <date>2026</date>
-    <desc lang="en">Portsmouth v Birmingham City
-Action from the Sky Bet Championship.</desc>
-    <icon src="https://iptv-epg.org/images/pefUP4mmEcAYVTKOpS6NcRo70YQW4QN06BEnQ1WNLUyvfoA-nd_sicbFaDAT6z7f-qfDKNc92rg1ZJ8ZQdoWE2kLC_T85ritUuzOtc6mAuwlRSl-dLk7GUA_FjFASfn0aQpBW_ntIc6uwi7bWkglIb6DdOh5xwKz3ofnR5ypM4x48048sfb-bibmCwOOpuC8NP90oNkphL2vcNVlCr1ACRXbnWrMk14RHzAYXNEkJCj6-MpoBh-CdEXmfkzgeNPDrH_rWiADhU3LrRIdO4T-14tz-VrZ82dw4hyTR78A2HMlqVH7Rk07PgMXV-CzXTCYsT0Xngj4" />
-    <title lang="en">EFL Championship</title>
   </programme>
   <programme start="20261213001500 +0000" stop="20261213003000 +0000" channel="SkySportsFootball.uk">
     <category lang="en">Sports</category>
@@ -18134,13 +18107,6 @@ Watford play host to Bolton Wanderers at Vicarage Road in the Sky Bet Championsh
     <icon src="https://iptv-epg.org/images/x9od0_z1WnBoIAUJ-yHpy30WLEx31BFuXHp8d5ZDERXecybqdLS0ojnNVEbbY0R7wy9Y7516eLnZDy0JnLpe0qn3SWU2LDO0oHt3PT_4oofCVLUOqztW20YWEyT8yvdE1ly8xhfOvnxuBx4yJfKw1ipXrjcPXM5EZsZL9wZaSQH683mIH0M_Rzj4F09PyQAMbI5vM9p9UV3jw_NFs4liPabzW2qfv0MDj6jzvnpropGH8DRxi1rqCYOz-528yjYJpI2S-W829JkpkosZNdYb770JVUPNXC0t-9-lwUn1pZHBs6PXrbTCwK1NKWJJ-w5BIfCzrEvX" />
     <title lang="en">EFL Championship</title>
   </programme>
-  <programme start="20261213000000 +0000" stop="20261213010000 +0000" channel="SkySportsMainEvent.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Sports Talk</category>
-    <desc lang="en">Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers.</desc>
-    <icon src="https://iptv-epg.org/images/ESvMlkgTrylHryPgYKPNJAmG1YPP-KeTZMbwAHkfX5ywoyYukT9CXai9eaQxZp877Z-w41GEDZ-et_kkGuzXA3-3JEHMLwMFvo2ybPNeCTxa4NL47H1MCj-kqc0f0ywhi7_zlMqJaTmzEJZ-R_mBfqhVyp2uPqIays_oxmyL_DvuVqasDT6tFE9ty6XlJ_Uq8C9pXWclGH7G-CHiD2-2r7gTx_ZnxY0NjHJRcPTJE8RJuzeMVIxhwpw-ag3tCjYQytitH8fGbzHnh7shUUv9TFD1bTIsQAicNzQTJ6GQEFKSVOyXCi7PpaxVpZLZa61_yy2HVOKe0Fl7_XBSE9uHS_9B" />
-    <title lang="en">Sky Sports News</title>
-  </programme>
   <programme start="20261213010000 +0000" stop="20261213020000 +0000" channel="SkySportsMainEvent.uk">
     <category lang="en">Sports</category>
     <category lang="en">Sports Talk</category>
@@ -19075,15 +19041,6 @@ A match-up from week 15 of the 2026 NFL season.</desc>
     <icon src="https://iptv-epg.org/images/xYrkwmDox95ZJ9lytUKfMuMqSZuR8up4BYg1qfH2RamrPmnnk2U0Lq7FQjd9Hrnc9FRwcsfkcpiRiaX37f0nDIVkn2K2xnGH0DH2fZbLjR8gas8gWUWK236aJb4PNI2-IuYG9ch-amVMwAicPfyY_piej8Qwrw91JLwjVnzOMYrBTtEH51HWP0vMa6YSlyQh0at2QjZIIgv2qP_q6Eg_pkhxvu4HHFz0JeTc2zSeuk4uz4e9We1PeqRdspOXF90hy5qUmoPyjWKCGkWB86ExhpYL_vqu698gfQ2jeuFFGjU6FrMvVtifNnqET5R4TJzDLr8PO5m4" />
     <title lang="en">NFL Football</title>
     <live />
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213003000 +0000" channel="SkySportsPremierLeague.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <date>2026</date>
-    <desc lang="en">Manchester City v Chelsea
-Sky Sports broadcasting of live football from the Premier League.</desc>
-    <icon src="https://iptv-epg.org/images/tx7pFI9YmFDYimrK20JYgBzXrIZGL1YmAwP5gkNL-zoV_dkJUj7dJ-HCwOdaheZRy3ATChgsI0p-jDothVO92q6rY0eUC7tN5VbaWJOATTLU6WzofSSd5JHUCmuO5zrgA_P3L91_5nvqO0bRsRuLWwpbgBlL26-aihCzTIh7MpTO8baBOMYKpCDQhuqWRuIaGpIl9NekKJnUToqnnKqiwc9wMEag82PxZZzXKb_nQUQTR87tVG4Y3M3oA2rUyJSEZSgjbebqjSPHh0fK2zkIHcGSqqSnInWaiHXzSLIRszaHMnI17aB_Jtl_NH4zWCadKVhbr0_U" />
-    <title lang="en">Saturday Night Football</title>
   </programme>
   <programme start="20261213003000 +0000" stop="20261213010000 +0000" channel="SkySportsPremierLeague.uk">
     <category lang="en">Sports</category>
@@ -21577,16 +21534,6 @@ Manchester City play host to Hull City at the Etihad Stadium in the Premier Leag
     <icon src="https://iptv-epg.org/images/e5s5yAFJMOLpUijlpm6fglteAbCQnT7hGg36pWrzyzDkR_ZLJlSO_Z-tW0nnCPA6kxPrYOgM94hs_aoX5N1RODA7aHAqEFgYnpWdZ6KOC3IFt_HQ6KltSM4499uWpbke2i8CM88fTuQRm_7YFwzhOsYh6nPN03hV2uBxYDFBrckiUlLwUs41u_dHnJIHFPo5ijUCGITV-n6MJpDXIbPtHqWVcgUmX1QnCXbWw-lzdaz6a90K-JQQdu0uLZSxat6_g9BGo7ET7eMqYMvLX7oPgKr7VJXQchzVudUJRmhLboPH-N7KnvBdGac75htYq37OOEWwHhHp" />
     <title lang="en">Premier League</title>
   </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="TNTSports1.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Mixed Martial Arts</category>
-    <date>2026</date>
-    <desc lang="en">UFC 335: Prelims
-Action from the UFC 335 prelims at the T-Mobile Arena in Las Vegas ahead of the lightweight title bout between Charles Oliveira and Diego Lopes.</desc>
-    <icon src="https://iptv-epg.org/images/WZNa0T5LSxuE4TuakPD74WYkm4y31pz1czh4x9wnCro_ZEkWcZhxuRACH4xIQkAe86URXU19vcQlMN7En5Zg7o2POt2EDYl4D1NX_KOXYAHScK5wlCMEBceQj5icgQXePfIhdluTwqFu3Ud8xK_sGy637gaT5MG7G85Odf9k0sAqBJcu3rg1kcf-RwK7UTR8aFaMbYiGfZw2hgbiy8PyVdHKpQqdBMsKP1PgZJAHrJKmhzSUnMXmNHnvgG31Qsejdyfle31A7wqv7VOFiKVd7Y_ys8BynuWTdUqhBbASdWvGT3N_TDsxfOafPBkk8TBFCWsrSIkF" />
-    <title lang="en">The Ultimate Fighting Championship</title>
-    <live />
-  </programme>
   <programme start="20261213020000 +0000" stop="20261213055500 +0000" channel="TNTSports1.uk">
     <category lang="en">Sports</category>
     <category lang="en">Mixed Martial Arts</category>
@@ -22832,16 +22779,6 @@ Test match cricket action from Australia.</desc>
     <icon src="https://iptv-epg.org/images/HA2myE88fx8DO9DcGARgfP4_bNsgMrs3QvEny-Edx_8uf6dCt46B_eaWySK0rX3oyw1TVDVj8iulUIXZidXPl0TaEa4xaetJq8Q99eNbDw3bq4jBZDFXB3K_OtTPRM87Ou8SyEJ7KcAoK-d08yRArEWOKp5Kst9qcGhOAi1MlNTbPSj_oJQMdtk4XgTAP11fkNjWC8h-geMhAdEU1EqyGcv7hSZDRcNKvukh_bfTVh6HsTByFLBBz_y44BVNcmqo92M6ne9jRaBCxBBIGDIr_kYJBeqOH22n5d8dmU2We_y52Omnw7YaaFl1jJFbmDYlQ5wOGWpV" />
     <title lang="en">Test Cricket</title>
     <live />
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213001500 +0000" channel="TNTSports2.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <date>2018</date>
-    <desc lang="en">S1 E3 — 2017 and 2010
-We look back at Real Madrid's historic 2017 Champions League final success over Juventus. Plus, we remember Inter Milan's victory against Bayern Munich in 2010.</desc>
-    <episode-num>S1 E3</episode-num>
-    <icon src="https://iptv-epg.org/images/gZ72u0tvR90J-XA1sZLMbbAA-2hG6tjCfaGwDiV0TYI16Zo3Zz0hAgwpg2bnHwVCp9lT4toQwIlGALfanvg3imHdU4NQ5JmEAce8RyS-Hv62MPW-E5rPaoFCNSGGERpPtCSBOTOA3gtMu4jdG51tMCOhlcTYPp8d6-zQVVNOAA4y52pEEIuUpr-SW3pMfCOL4jPgfog-R5I4GC9goRG86-j2bywqW2CysSq8vt5XYDs2hlDCfCuD9NFSgGT0QxdjB1ESnTfyg1RaW0DbwT8pmc70cx9kloXWIKyq2VphEeyK9IsmKWXhd0sEA7gaPF1sstricuky" />
-    <title lang="en">UEFA Champions League: Stories of the Finals</title>
   </programme>
   <programme start="20261213001500 +0000" stop="20261213003000 +0000" channel="TNTSports2.uk">
     <category lang="en">Sports</category>
@@ -24684,15 +24621,6 @@ Coverage of the Scottish Open, part of the Home Nations Series.</desc>
 Action from the last 16 of the 36 Vegas Mixed Pairs as teenage sensation Jaden Billingham enters alongside returning multiple UP Champion Kirsty-Lee Davies.</desc>
     <icon src="https://iptv-epg.org/images/q27E5VjMy4LYGKQiqn1ieVEDOAfOKAVpyrYTzGBpU6-tiNxaAUc4xQ3f4uVDwW5MXsPl_qBxT8MBkx6hpfRLA1ps3EGwwxSEnZX5S8Z96J6CfUDeHrmMDdaj9YuHH8ImySrRbgfJwsSqPFohN-H4r1Yx1Y5FxAlRk6DYfRgkURsgyF_rk--d5Z2rU9jkeKEhdK_0SyJ23VhbPl5iL2_xaZknTyIsAcOb6od6UycaCQ38O8LQdI4BbKwvp67XKfG3LzuLTpONaqgvWAOvwo3GN9egxDZgb6e--rd2UxoKm4yCjiVabXgiqFcd_-cM3Ek7AYKzlmlT" />
     <title lang="en">Ultimate Pool Mixed Pairs Cup</title>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213003000 +0000" channel="TNTSports3.uk">
-    <category lang="en">Sailing</category>
-    <category lang="en">News Magazine</category>
-    <date>2026</date>
-    <desc lang="en">SailGP
-A behind-the-scenes look at the 2026 Rolex SailGP Championship, as 13 national teams battled for glory.</desc>
-    <icon src="https://iptv-epg.org/images/6rbFXb_j52O2TwmBo6MFpYuDLrMYfNYnGq2PFAXy9HZlm9BsO-W8llqGsKVpKg78VWECmJhleS24cRO0gHt3kiqEkFQHmI2A0eQ6MI_vYG3p3YXnFkPhkucZJHzzYoXOUjBlC6ql8OkrcY6BAlq6mZLPnKziKziJspVYp3RhN3s8yDqHAtmvjDdQ2qMOit-cn1Ma33tI2Yl_JsGrutekeFTZgSPjJvhBsFHCmvnRfL3lrBZnzKhXrgeWk5BT-ZFvX7PNN6bkyHXLP-5OQGi9StCa3nyDLzQlR7HMREgC2PvTPPK346H5e8dxNPGWsa1GBcHmS3o3" />
-    <title lang="en">The Spirit of Yachting</title>
   </programme>
   <programme start="20261213003000 +0000" stop="20261213004500 +0000" channel="TNTSports3.uk">
     <category lang="en">Sports</category>
@@ -26546,16 +26474,6 @@ The best bits from TNT Sports over the last week, including exclusive interviews
     <icon src="https://iptv-epg.org/images/92G8a5TevklKAU4_r4SevQa-i0_aXvaLizdzIKVZXWCPW3BvJhzu8tXMKPd7Mrjw5R2yitgsA2-srfjo7t5uhVns4_eIzMqKAPBwPmmDmGschP564t84YJET37lrggHcCjPw5Udjq3ARVbLkmk-CNgUAO0PUDxdqr_qCxYeHgX7Q_SOebacrFisu3y6mFmGfE4KFyAb-SHwS1e_LNge0CvXi6qZqmrGsI5sIVkuOJZT_O4Pik3LBV85y0pNJ1uX9jJsS1fo6HJ9v-nJzLckW8bEBQFU8TBi8ipqCe17VfUWhYLSvAn8Sug8BLWE6H_RtV2oOsxPg" />
     <title lang="en">TNT Sports Reload</title>
   </programme>
-  <programme start="20261213000000 +0000" stop="20261213003000 +0000" channel="TNTSports4.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Skiing</category>
-    <date>2026</date>
-    <desc lang="en">Titisee-Neustadt: Men's HS142
-Day one of the men's HS142 at the FIS Ski Jumping World Cup in Titisee-Neustadt, Germany.</desc>
-    <icon src="https://iptv-epg.org/images/sYmZccHGO08acm5Fhswf_GmFinxZ0Hr4Rr7p_ElunbeEqGzRPo-X_vKgxZaEmoUrxPXelUWiOzolwc1fMRXU4mDQOatcl5cdL_xmwhhqdsE7kZMGBB9nlW76uQM0q6N1WZrhCxalPIXzba0u-f9qJ3MsbXLt7phrQZ38tAIQ8D_2RbCsGeb77ZCqxyvlhYUAxhMHe6h29iZKSaYpnMpN_aV6mmulBGcqtIKxq7tjg5LSmGsgUFYAgkf8LDQET9w_oBVWT8NjzfWkpRgILw2yzd2JxW7GVI3-JmrIQ7JDVWIACJmFTuRvarg6dEcVhCMEOKzMLX6P" />
-    <title lang="en">FIS World Cup Ski Jumping</title>
-    <live />
-  </programme>
   <programme start="20261213003000 +0000" stop="20261213010000 +0000" channel="TNTSports4.uk">
     <category lang="en">Sports</category>
     <category lang="en">Skiing</category>
@@ -28338,59 +28256,6 @@ Team Shevchenko's Roedie Roets takes on Team Grasso's Kaan Ofli. Valentina and A
     <display-name>DE - SPORTDIGITAL FUSSBALL</display-name>
     <icon src="https://iptv-epg.org/images/9gnkJxInoqhLyHK0YVlJY93xlwHmHMVurrsMYpWVJCLvCP-7wVhA_b1LJLNam703ZFK0VL2FjUwmolygsgK1RYixCDR8NTWJdkvjvnnIk26tovxjfQqtMwsOa7k_bg" />
   </channel>
-  <programme start="20261212172500 +0000" stop="20261212194500 +0000" channel="SPORTDIGITALFUSSBALL.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <desc lang="de">Al-Nassr - Al-Shabab, Saudi Pro League (15. Spieltag).</desc>
-    <title lang="de">LIVE Al-Nassr - Al-Shabab, Saudi Pro League (15. Spieltag)</title>
-    <live />
-  </programme>
-  <programme start="20261212194500 +0000" stop="20261212201500 +0000" channel="SPORTDIGITALFUSSBALL.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2023</date>
-    <desc lang="de">scooore Portugal! Alle Tore.</desc>
-    <icon src="https://iptv-epg.org/images/-sOrnIDdB85fA7FzK2RDMNbOajwDBSMYbpZNxHgObn07W_uVNX5c8g8-zaZAlOfRAj-dGfE352-S0EiSaqiJcPGSG-iUT3NLhhy8rEVI_KwEOPiQX58OmGUIpqioEwNlAuzXh_zAHEKk1i-tDfK-3ILU1t1POJIZ" />
-    <title lang="de">scooore Portugal! Alle Tore, Highlights Primeira Liga (13. Spieltag)</title>
-  </programme>
-  <programme start="20261212201500 +0000" stop="20261212204500 +0000" channel="SPORTDIGITALFUSSBALL.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2025</date>
-    <desc lang="de">S1 E12
-Episode 12 - Argentinien.</desc>
-    <episode-num>S1 E12</episode-num>
-    <icon src="https://iptv-epg.org/images/n9sOZqzgj8KLEcKdDV2dF63Ohp2FCmhvgsvCX5tNvHE4xAvj6zYsWufKdNxQJOeYb04jcbrXDOASqq8Id2lZkJd677XkIUfsmkPgItbjbBzYnr1skK_xi1s_ZaJCe4QnYmZUWuyixjNOi0xmtt2-elKjTrhBiKc" />
-    <title lang="de">Football Nation, Argentinien (12)</title>
-  </programme>
-  <programme start="20261212204500 +0000" stop="20261212211500 +0000" channel="SPORTDIGITALFUSSBALL.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2025</date>
-    <desc lang="de">S1 E20
-Es gibt keine größere Leidenschaft im Fußball als die für unsere Nationalmannschaft.</desc>
-    <episode-num>S1 E20</episode-num>
-    <icon src="https://iptv-epg.org/images/n9sOZqzgj8KLEcKdDV2dF63Ohp2FCmhvgsvCX5tNvHE4xAvj6zYsWufKdNxQJOeYb04jcbrXDOASqq8Id2lZkJd677XkIUfsmkPgItbjbBzYnr1skK_xi1s_ZaJCe4QnYmZUWuyixjNOi0xmtt2-elKjTrhBiKc" />
-    <title lang="de">Football Nation, CONMEBOL (20)</title>
-  </programme>
-  <programme start="20261212211500 +0000" stop="20261212214500 +0000" channel="SPORTDIGITALFUSSBALL.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="de">Berichtet wird von den Highlights der Halbfinalbegegnungen.</desc>
-    <icon src="https://iptv-epg.org/images/CxruUTc13jXvRem5nJrUv6CpMnlppH6anNrWYjMdEZEdY71ahga3l1tbVr_N3qskDzDcwJHSWhv7uBKPVmDad4a7b4MUnlDyH1QVPzaGAdRkCtv5_DWQXb-3QNg9ByqAEk_uMegiKoBtMo80mI4zNWD-PYgaf7Fv" />
-    <title lang="de">scooore Argentinien! Alle Tore, Highlights Liga Profesional Clausura (Halbfinale)</title>
-  </programme>
-  <programme start="20261212214500 +0000" stop="20261213003000 +0000" channel="SPORTDIGITALFUSSBALL.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="de">Finale: River Plate - Rosario Central
-Aus dem Estadio Ciudad de La Plata in La Plata, Argentinien.</desc>
-    <icon src="https://iptv-epg.org/images/UFHqeAgEa_igrzG5FElqruuMpV04Xdr58OovU_ayfjY__mJgc_EY7NqrVisHyPsxDL-iwQOgsCBjBAsoviCRKJ__MVvu13XZ_ZrpGg7H2oF_ngvETAtZE0pWCVx8_W67T0lKGaGQ15aYT__WOGHlXYl8h_GV4tc" />
-    <title lang="de">LIVE CA Rosario Central - CA River Plate, Liga Profesional Clausura (Finale)</title>
-    <live />
-  </programme>
   <programme start="20261213003000 +0000" stop="20261213023500 +0000" channel="SPORTDIGITALFUSSBALL.de">
     <category lang="de">Sport</category>
     <category>Sports</category>
@@ -29285,14 +29150,6 @@ Aus dem Prince Mohamed bin Fahd Stadium in Ad Dammam, Saudi Arabien.</desc>
     <display-name>ES - DAZN LaLiga</display-name>
     <icon src="https://iptv-epg.org/images/qMQtAIGQoLsWjo5ZU0KtnUnlifl0E0u_qaLs8fhNO8KKha0byvQNw-iVMPFyh5G3cGD2j544pdYxR6qtj9wY5ts3hiW1jghcaejBB75Ri_zkHA" />
   </channel>
-  <programme start="20261212170000 +0000" stop="20261212210000 +0000" channel="DAZNLaLiga2.es">
-    <desc lang="es">DAZN LaLiga 2.</desc>
-    <title lang="es">DAZN LaLiga 2</title>
-  </programme>
-  <programme start="20261212210000 +0000" stop="20261213010000 +0000" channel="DAZNLaLiga2.es">
-    <desc lang="es">DAZN LaLiga 2.</desc>
-    <title lang="es">DAZN LaLiga 2</title>
-  </programme>
   <programme start="20261213010000 +0000" stop="20261213050000 +0000" channel="DAZNLaLiga2.es">
     <desc lang="es">DAZN LaLiga 2.</desc>
     <title lang="es">DAZN LaLiga 2</title>
@@ -29480,56 +29337,6 @@ Espacio diario para el repaso de lo más actual del fútbol internacional. De lu
   <programme start="20261219000000 +0000" stop="20261219040000 +0000" channel="DAZNLaLiga2.es">
     <desc lang="es">DAZN LaLiga 2.</desc>
     <title lang="es">DAZN LaLiga 2</title>
-  </programme>
-  <programme start="20261212165500 +0000" stop="20261212172000 +0000" channel="DAZN1.es">
-    <category lang="es">Entretenimiento</category>
-    <date>2026</date>
-    <desc lang="es">Pedro Rodríguez, la grandeza no entiende de escenarios
-Pedrito, campeón del Mundo en 2010 y leyenda del FC Barcelona, repasa su carrera deportiva tras anunciar la retirada.</desc>
-    <icon src="https://iptv-epg.org/images/vlbfHTMJNO_Mh1_UwwDOhV91y_kJsk5T_nM4_OhUyiNnqoluLc7Ax0G77BLK3LQ8jKBrwI0_rd5685ppClEnNhMl5YcPJht2LLm_MZE7VLvKkjvI" />
-    <title lang="es">Premier Corner by Guiness 0,0: Pedrito</title>
-  </programme>
-  <programme start="20261212172000 +0000" stop="20261212192700 +0000" channel="DAZN1.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">El Chelsea de Xabi Alonso, tras dos victorias consecutivas, pone a prueba su recuperación ante un Manchester City que solo ha ganado uno de sus últimos siete partidos de Premier pero que es segundo en la tabla a cuatro puntos del Arsenal.</desc>
-    <title lang="es">Premier League (T26/27): Manchester City - Chelsea</title>
-  </programme>
-  <programme start="20261212192700 +0000" stop="20261212213200 +0000" channel="DAZN1.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">El crecimiento del fútbol femenino se ve reflejado semana a semana en la Liga F, la máxima competición de clubes de España. El Barcelona, dominador de la competición durante las siete últimas temporadas, es el rival a batir. Los otros 15 equipos pretenden plantar cara.</desc>
-    <icon src="https://iptv-epg.org/images/J8xsQVlOy3EyV-6AJCkxTPbTWVuyehnsXA00tNkJjoNlWkD7Eh4QDGN-paKGCns5mjXBZBjKiYWdTc0KCcMZhxswQ1-hf9AJrpRxhf2PaQZpWSwq" />
-    <title lang="es">Liga F (T26/27): Alavés - Real Madrid</title>
-    <live />
-  </programme>
-  <programme start="20261212213200 +0000" stop="20261212220700 +0000" channel="DAZN1.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <date>2026</date>
-    <desc lang="es">S2026 — Valencia
-Vive cómo fue el último Gran Premio de Marc Márquez en MotoGP con su equipo Ducati con el que ha conseguido dos mundiales consecutivos para la escudería italiana.</desc>
-    <episode-num>S2026</episode-num>
-    <icon src="https://iptv-epg.org/images/m-d26KWsrmmGBm4jF2YSKOSRluyOcvotPNYW04fLAqFnWSpWDdarwax8DCBIGULkjPYge6ciLuxWuJech1hEAIdaIE60ADEYG0bjzbNU57LjKNEn" />
-    <title lang="es">Inside Ducati</title>
-  </programme>
-  <programme start="20261212220700 +0000" stop="20261212233300 +0000" channel="DAZN1.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">S2026
-El Mundial de motociclismo pone el broche de oro a su temporada en el circuito de Cheste. La cita valenciana servirá para homenajear a Marc Márquez tras conseguir el título la semana pasada en Portugal.</desc>
-    <episode-num>S2026</episode-num>
-    <title lang="es">MotoGP - GP de Valencia : Carrera MotoGP</title>
-  </programme>
-  <programme start="20261212233300 +0000" stop="20261213001900 +0000" channel="DAZN1.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <date>2026</date>
-    <desc lang="es">S2026 — Valencia
-Estrenamos nueva temporada de Código MotoGP, programa presentado por Natacha Alfageme en el que, cada lunes después de Gran Premio, se descubrirán todos los secretos y los mejores momentos que pasaron desapercibidos durante el fin de semana.</desc>
-    <episode-num>S2026</episode-num>
-    <icon src="https://iptv-epg.org/images/PkQjaPNWrykV54pbauvMkbkNG5zNio63Piwuz9fuiO7xEAMiwce3On1VUQhX88ZcKKmX6jjHu9UIANL9JH40lKOPzDqbbYWrpqkJeau5T16HebVM" />
-    <title lang="es">Código MotoGP</title>
   </programme>
   <programme start="20261213001900 +0000" stop="20261213010000 +0000" channel="DAZN1.es">
     <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
@@ -30126,27 +29933,6 @@ Revive lo mejor de cada fin de semana en ''The Post'', el programa con el mejor 
     <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
     <title lang="es">Disfruta de DAZN en Movistar Plus</title>
   </programme>
-  <programme start="20261212172400 +0000" stop="20261212173200 +0000" channel="DAZN2.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">S2026
-Matchroom vuelve a Mónaco para su evento anual, en el que el combate estelar enfrentará al campeón británico y europeo de peso medio, George Liddard, contra Michel Soro por el título mundial de la IBO.</desc>
-    <episode-num>S2026</episode-num>
-    <icon src="https://iptv-epg.org/images/-5Dz8BgW6zVTWtHVzXU40P4Tnk2Wj_ix18v9kq_Ss0fBvxjEwg7v0PgeD981iS6ZMw0cxiEwN-uO7ZsTBNooy25GeX2SQY-zXD4AAk8UufKtzagV" />
-    <title lang="es">Boxeo: velada George Liddard vs. Michel Soro : George Liddard vs. Michel Soro</title>
-  </programme>
-  <programme start="20261212173200 +0000" stop="20261212220000 +0000" channel="DAZN2.es">
-    <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
-    <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="DAZN2.es">
-    <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
-    <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213040000 +0000" channel="DAZN2.es">
-    <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
-    <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
   <programme start="20261213040000 +0000" stop="20261213080000 +0000" channel="DAZN2.es">
     <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
     <title lang="es">Disfruta de DAZN en Movistar Plus</title>
@@ -30347,14 +30133,6 @@ Matchroom vuelve a Mónaco para su evento anual, en el que el combate estelar en
     <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
     <title lang="es">Disfruta de DAZN en Movistar Plus</title>
   </programme>
-  <programme start="20261212170000 +0000" stop="20261212210000 +0000" channel="DAZN3.es">
-    <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
-    <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213100000 +0000" channel="DAZN3.es">
-    <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
-    <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
   <programme start="20261213100000 +0000" stop="20261213140000 +0000" channel="DAZN3.es">
     <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
     <title lang="es">Disfruta de DAZN en Movistar Plus</title>
@@ -30534,14 +30312,6 @@ Matchroom vuelve a Mónaco para su evento anual, en el que el combate estelar en
     <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
     <title lang="es">Disfruta de DAZN en Movistar Plus</title>
   </programme>
-  <programme start="20261212170800 +0000" stop="20261212210800 +0000" channel="DAZN4.es">
-    <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
-    <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
-  <programme start="20261212210800 +0000" stop="20261213010800 +0000" channel="DAZN4.es">
-    <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
-    <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
   <programme start="20261213010800 +0000" stop="20261213050800 +0000" channel="DAZN4.es">
     <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
     <title lang="es">Disfruta de DAZN en Movistar Plus</title>
@@ -30705,109 +30475,6 @@ Matchroom vuelve a Mónaco para su evento anual, en el que el combate estelar en
   <programme start="20261219000000 +0000" stop="20261219040000 +0000" channel="DAZN4.es">
     <desc lang="es">Disfruta de DAZN en Movistar Plus.</desc>
     <title lang="es">Disfruta de DAZN en Movistar Plus</title>
-  </programme>
-  <programme start="20261212161500 +0000" stop="20261212163000 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.</desc>
-    <icon src="https://iptv-epg.org/images/m-d26KWsrmmGBm4jF2YSKOSRluyOcvotPNYW04fLAqFnWSpWDdarwax8DCBIGULkjPYge6ciLuxWuJech1hEAIdaIE60ADEYG0bjzbNU57LjKNEn" />
-    <title lang="es">Resúmenes LALIGA HyperMotion (T26/27): CD Leganés - Ceuta FC</title>
-  </programme>
-  <programme start="20261212163000 +0000" stop="20261212181500 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <date>2026</date>
-    <desc lang="es">Programa 12
-La jornada de LALIGA no termina con el pitido final del último partido. El Post ofrece las mejores imágenes y análisis de los partidos de la jornada. Es el programa perfecto para enterarte de todo lo que ha sucedido en cada encuentro.</desc>
-    <icon src="https://iptv-epg.org/images/m-d26KWsrmmGBm4jF2YSKOSRluyOcvotPNYW04fLAqFnWSpWDdarwax8DCBIGULkjPYge6ciLuxWuJech1hEAIdaIE60ADEYG0bjzbNU57LjKNEn" />
-    <title lang="es">El Post de DAZN (T26/27)</title>
-    <live />
-  </programme>
-  <programme start="20261212181500 +0000" stop="20261212183000 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <date>2026</date>
-    <desc lang="es">S1 — Antony
-Jugadores de primer nivel muestran sus habilidades con el balón.</desc>
-    <episode-num>S1</episode-num>
-    <icon src="https://iptv-epg.org/images/GRKsGSMkATf9uj3dspbcbjbsjutDTaXaxpM2KgpssUxZpGJCVgbCYctNeQ8MOYGK13e2Zw3IhtHN5_O8ziv6bAJ5IRIS8l_gRYibkFofe4hpgIBP" />
-    <title lang="es">Masterclass</title>
-  </programme>
-  <programme start="20261212183000 +0000" stop="20261212184500 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">Resumen con lo más destacado de cada uno de los partidos de Primera División.</desc>
-    <icon src="https://iptv-epg.org/images/m-d26KWsrmmGBm4jF2YSKOSRluyOcvotPNYW04fLAqFnWSpWDdarwax8DCBIGULkjPYge6ciLuxWuJech1hEAIdaIE60ADEYG0bjzbNU57LjKNEn" />
-    <title lang="es">Resúmenes DAZN LaLiga EA Sports (T26/27): Villarreal - Rayo</title>
-  </programme>
-  <programme start="20261212184500 +0000" stop="20261212190000 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.</desc>
-    <icon src="https://iptv-epg.org/images/m-d26KWsrmmGBm4jF2YSKOSRluyOcvotPNYW04fLAqFnWSpWDdarwax8DCBIGULkjPYge6ciLuxWuJech1hEAIdaIE60ADEYG0bjzbNU57LjKNEn" />
-    <title lang="es">Resúmenes LALIGA HyperMotion (T26/27): Cádiz CF - CE Sabadell</title>
-  </programme>
-  <programme start="20261212190000 +0000" stop="20261212193000 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <date>2026</date>
-    <desc lang="es">7 - 11 diciembre
-Espacio diario para el repaso de lo más actual del fútbol internacional. De lunes a viernes a las 15:00.</desc>
-    <icon src="https://iptv-epg.org/images/-5Dz8BgW6zVTWtHVzXU40P4Tnk2Wj_ix18v9kq_Ss0fBvxjEwg7v0PgeD981iS6ZMw0cxiEwN-uO7ZsTBNooy25GeX2SQY-zXD4AAk8UufKtzagV" />
-    <title lang="es">Trending - Lo mejor de la semana (T26/27)</title>
-  </programme>
-  <programme start="20261212193000 +0000" stop="20261212200000 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <date>2026</date>
-    <desc lang="es">Betis - Racing
-Toda la información previa a los partidos que va a emitir DAZN. Las noticias, las estadísticas, el análisis y los datos necesarios para disfrutar más de los encuentros.</desc>
-    <icon src="https://iptv-epg.org/images/-5Dz8BgW6zVTWtHVzXU40P4Tnk2Wj_ix18v9kq_Ss0fBvxjEwg7v0PgeD981iS6ZMw0cxiEwN-uO7ZsTBNooy25GeX2SQY-zXD4AAk8UufKtzagV" />
-    <title lang="es">DAZN Previa (T26/27)</title>
-    <live />
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
-    <icon src="https://iptv-epg.org/images/7bd7V6NweNvzQ1vhl-WTSF0dLYlxwBhizEP_Q5PGLMUya6CFXmAzRonQyCPzglcvdz6UxXEkpExAevTX5LZDYhsx2fPv_YwsR3Oxq-2o_6iq7qQH" />
-    <title lang="es">LALIGA EA SPORTS (T26/27): Real Betis - R. Racing Club</title>
-    <live />
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261212223000 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <date>2026</date>
-    <desc lang="es">Betis - Racing
-Tras la disputa de los encuentros, es tiempo para el análisis. Este espacio desmenuza los partidos ofrecidos por DAZN con las mejores imágenes, intenta esclarecer las polémicas y da la palabra a los que han sido los protagonistas sobre el césped.</desc>
-    <icon src="https://iptv-epg.org/images/-5Dz8BgW6zVTWtHVzXU40P4Tnk2Wj_ix18v9kq_Ss0fBvxjEwg7v0PgeD981iS6ZMw0cxiEwN-uO7ZsTBNooy25GeX2SQY-zXD4AAk8UufKtzagV" />
-    <title lang="es">DAZN Post (T26/27)</title>
-    <live />
-  </programme>
-  <programme start="20261212223000 +0000" stop="20261212233000 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">DAZN afrontó en el verano del 2026 el reto más desafiante desde su fundación: cubrir íntegramente el Mundial de fútbol. Este trabajo repasa los entresijos que hubo tanto delante como detrás de las cámaras. La victoria de España puso la guinda al pastel.</desc>
-    <icon src="https://iptv-epg.org/images/WYlhfnDRK87CxnESJItD-n5BEEBjxB7JTPd9CBqa80rU3CpEg4LqtnB8qRwA5lRgS0bMa-HGmJgESk8DEsCEHM77Cv_aG59N_jLeDmkbBCkphHHYNezOQw48eA" />
-    <title lang="es">El Mundial de nuestras vidas</title>
-  </programme>
-  <programme start="20261212233000 +0000" stop="20261212234500 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">Resumen con lo más destacado de cada uno de los partidos de Primera División.</desc>
-    <icon src="https://iptv-epg.org/images/m-d26KWsrmmGBm4jF2YSKOSRluyOcvotPNYW04fLAqFnWSpWDdarwax8DCBIGULkjPYge6ciLuxWuJech1hEAIdaIE60ADEYG0bjzbNU57LjKNEn" />
-    <title lang="es">Resúmenes DAZN LaLiga EA Sports (T26/27): Málaga - Barcelona</title>
-  </programme>
-  <programme start="20261212234500 +0000" stop="20261213000000 +0000" channel="DAZNLaLiga.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.</desc>
-    <icon src="https://iptv-epg.org/images/m-d26KWsrmmGBm4jF2YSKOSRluyOcvotPNYW04fLAqFnWSpWDdarwax8DCBIGULkjPYge6ciLuxWuJech1hEAIdaIE60ADEYG0bjzbNU57LjKNEn" />
-    <title lang="es">Resúmenes LALIGA HyperMotion (T26/27): Real Oviedo - Real Sociedad B</title>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213040000 +0000" channel="DAZNLaLiga.es">
-    <desc lang="es">DAZN LaLiga.</desc>
-    <title lang="es">DAZN LaLiga</title>
   </programme>
   <programme start="20261213040000 +0000" stop="20261213080000 +0000" channel="DAZNLaLiga.es">
     <desc lang="es">DAZN LaLiga.</desc>
@@ -31607,17 +31274,1314 @@ Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo do
     <display-name>PL - Polsat Sport Premium 2</display-name>
     <icon src="https://iptv-epg.org/images/6MjJoJG_KiMIImKGEzEgUH_s6kM3xIglJNoD3b5rv6fwhxM7KMA25zf5N6KyhqUT-QDkTt9u-X1l2EROrM1eEz3Tptzu1BhKu7x_UiJ7MgT5Ifx4Jp9cSAVfZqA" />
   </channel>
-  <programme start="20261212170000 +0000" stop="20261212230000 +0000" channel="PolsatSportPremium1.pl">
+  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
     <category lang="pl">Sports</category>
-    <desc lang="pl">Brak zaplanowanych transmisji sportowych.</desc>
-    <icon src="https://iptv-epg.org/images/1cItoOUhKbzQjOsXcOchEhStiwY_9ooRQXlIw_yHGcUp7PbUK9O1y17WF9BLoe7YhUlkz4UWD43OD31PDLUEcazBHK1K1BmABXrduHhTtQ" />
-    <title lang="pl">Brak zaplanowanych transmisji sportowych</title>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
   </programme>
-  <programme start="20261212170000 +0000" stop="20261212230000 +0000" channel="PolsatSportPremium2.pl">
+  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
     <category lang="pl">Sports</category>
-    <desc lang="pl">Brak zaplanowanych transmisji sportowych.</desc>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261213120000 +0000" stop="20261213133000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">bobsleje</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Bobsleje: Zawody Pucharu Świata w Innsbrucku.</desc>
+    <icon src="https://iptv-epg.org/images/jVxxEEdEkP5Cwq8AoeM7_345-MMk9FcuHtu7IJjQIrjavvsSvaxA5e1pDpkSsGWIIVNS98_-CtwSTQd1L97xLQjKESrKqVxVvxeFe42IBQ" />
+    <title lang="pl">Bobsleje: Zawody Pucharu Świata w Innsbrucku</title>
+    <live />
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213150000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">bobsleje</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Bobsleje: Zawody Pucharu Świata w Innsbrucku.</desc>
+    <icon src="https://iptv-epg.org/images/jVxxEEdEkP5Cwq8AoeM7_345-MMk9FcuHtu7IJjQIrjavvsSvaxA5e1pDpkSsGWIIVNS98_-CtwSTQd1L97xLQjKESrKqVxVvxeFe42IBQ" />
+    <title lang="pl">Bobsleje: Zawody Pucharu Świata w Innsbrucku</title>
+    <live />
+  </programme>
+  <programme start="20261213150000 +0000" stop="20261213160000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Program poświęcony wydarzeniom w polskim sporcie. Nie zabraknie w nim informacji z różnych dyscyplin, fachowych analiz, zapowiedzi i podsumowań zawodów, ciekawych rozmów z zawodnikami, działaczami i ekspertami, a także materiałów reporterskich. Magazyn prowadzą Aleksandra Szutenberg i Paulina Czarnota-Bojarska.</desc>
+    <icon src="https://iptv-epg.org/images/8mnpRIu8VhvkF3Eoh9Hz1oHkGzP9f5FmpVmPATxn74rmOO-6pnGHx3PaAQp6OtuOcIFSxIIXyntdCPb2vBSIbeMGHMAipWsWB7lAPqw4kw" />
+    <title lang="pl">Magazyn Polskiego Sportu</title>
+  </programme>
+  <programme start="20261213160000 +0000" stop="20261213190000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">tenis</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii - mecz finałowy gry pojedynczej.</desc>
+    <icon src="https://iptv-epg.org/images/C0w8W5PSbinxJK8uy4Nd3Ns05tirCqJDP1UbAIfcYtMkgKvMWiJRWc7BAgYib2QPvSqUd6ncrlkzGFG9dUmnA2uyGiyHvlxTR8aq_KyJ1g" />
+    <title lang="pl">Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii - mecz finałowy gry pojedynczej</title>
+    <live />
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213200000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Magazyn Ligi Europy i Ligi Konferencji.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Magazyn Ligi Europy i Ligi Konferencji</title>
+  </programme>
+  <programme start="20261213200000 +0000" stop="20261213220000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Duma Podlasia spróbuje pomścić Lecha, który przegrał z Crystal Palace 0:4. By zaskoczyć reprezentanta Premier League, musi zagrać co najmniej tak jak w meczu z Fiorentiną w ubiegłym sezonie zakończonym wynikiem 4:2.</desc>
+    <icon src="https://iptv-epg.org/images/UzAqWDGCaUkNUariBxJHGKvBr7kuVInMka57ecqbo3tavsTzbFblZsz4NSXlvEbUehyAocr9lYtb98_abg39TYdQFOj5zoEISvVmNsX8Tw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Jagiellonia Białystok - Crystal Palace FC</title>
+  </programme>
+  <programme start="20261213220000 +0000" stop="20261214000000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Kolejorzowi nie wiedzie się w Lidze Europy. Przed nim starcie z węgierskim Ferencvarosem, pogromcą Górnika Zabrze w eliminacjach. Zespół z Budapesztu po pięciu kolejkach miał na koncie aż trzynaście punktów.</desc>
+    <icon src="https://iptv-epg.org/images/v72bAML5xjkDpcflV4ibVqgtrbJrfur62supoEVbU4b0Jd5dCef6lmNSa6P3GCLECzSZbK1KkzKST4xZFG8vMI0qcIuf5jYQQ6W334spKA" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Lech Poznań - Ferencvárosi TC</title>
+  </programme>
+  <programme start="20261214000000 +0000" stop="20261214020000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261214020000 +0000" stop="20261214040000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261214040000 +0000" stop="20261214060000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261214060000 +0000" stop="20261214073000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261214073000 +0000" stop="20261214090000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261214090000 +0000" stop="20261214103000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261214103000 +0000" stop="20261214120000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261214120000 +0000" stop="20261214133000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261214133000 +0000" stop="20261214150000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261214150000 +0000" stop="20261214163000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261214163000 +0000" stop="20261214180000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261214180000 +0000" stop="20261214193000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261214193000 +0000" stop="20261214210000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261214210000 +0000" stop="20261214223000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261214223000 +0000" stop="20261215000000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261215000000 +0000" stop="20261215013000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Od zaskakującej porażki 1:2 z Hajdukiem Split rozpoczęli swoje występy w Lidze Konferencji UEFA piłkarze AFC Ajaxu Amsterdam. Jeśli nie poradzili sobie z przeciętnymi Chorwatami, to jak zaprezentują się na tle solidnej Atalanty BC? Kibice z Amsterdamu są pełni obaw.</desc>
+    <icon src="https://iptv-epg.org/images/SB8XQwa41dUPvdvfs-0mNMKqcg9N_u2M8sEy_VXLLVHOydkWOHx5nKmXjxsACNFl4rjlZL9lsFowoQSA_U733AKN5OJ1ydZ3kBkePRqNFw" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - mecz: AFC Ajax Amsterdam - Atalanta BC</title>
+  </programme>
+  <programme start="20261215013000 +0000" stop="20261215030000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Mjällby bardzo dobrze radzi sobie w LK. Na swoim koncie ma obecnie 7 punktów i walczy o miejsca dające bezpośredni awans do 1/8 finału. Przybliżyć się do nich może pojedynkiem z Kairatem Ałmaty. Zespół z Kazachstanu wciąż czeka na pierwsze zwycięstwo w europejskich pucharach. Blisko zanotowania go był już w poprzedniej kolejce. Ostatecznie jednak musiał zadowolić się remisem z Atalantą (1:1).</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - mecz: Kairat Ałmaty - Mjällby AIF</title>
+  </programme>
+  <programme start="20261215030000 +0000" stop="20261215043000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Duma Podlasia w pierwszej kolejce fazy ligowej Ligi Europy zmierzy się z Olympiakosem SFP. Jagiellonia Białystok awansowała do rozgrywek po zwycięskim dwumeczu z Iberią 1999 w finale kwalifikacji. W obu spotkaniach podopieczni Adriana Siemieńca okazali się lepsi, wygrywając 4:0 i 2:1. Grecki zespół walczył natomiast o Ligę Mistrzów, jednak na drodze do fazy głównej uległ NEC Nijmegen 1:2 i tym samym trafił do rozgrywek drugiej rangi w europejskich pucharach.</desc>
+    <icon src="https://iptv-epg.org/images/UzAqWDGCaUkNUariBxJHGKvBr7kuVInMka57ecqbo3tavsTzbFblZsz4NSXlvEbUehyAocr9lYtb98_abg39TYdQFOj5zoEISvVmNsX8Tw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Olympiakos SFP - Jagiellonia Białystok</title>
+  </programme>
+  <programme start="20261215043000 +0000" stop="20261215060000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Mistrz Polski rywalizację w fazie ligowej Ligi Europy rozpocznie od meczu z Crystal Palace FC. Angielski zespół w poprzednim sezonie potwierdził swoją klasę w europejskich pucharach, wygrywając Ligę Konferencji. Lech Poznań czeka więc wymagające starcie.</desc>
+    <icon src="https://iptv-epg.org/images/y_97D4MCz0mzbuxE90XM4UHAUbGeC7-bqM4KbPUtLY-DKUhj_bZsz3LjeYh6akbISVqbKWaGhbXS0NEkN8lZ7yE6_FyKe9QfGRHIlAXAlQ" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Crystal Palace FC - Lech Poznań</title>
+  </programme>
+  <programme start="20261215060000 +0000" stop="20261215073000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261215073000 +0000" stop="20261215090000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215103000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261215103000 +0000" stop="20261215120000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215133000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261215133000 +0000" stop="20261215150000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215163000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261215163000 +0000" stop="20261215180000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Duma Podlasia spróbuje pomścić Lecha, który przegrał z Crystal Palace 0:4. By zaskoczyć reprezentanta Premier League, musi zagrać co najmniej tak jak w meczu z Fiorentiną w ubiegłym sezonie zakończonym wynikiem 4:2.</desc>
+    <icon src="https://iptv-epg.org/images/UzAqWDGCaUkNUariBxJHGKvBr7kuVInMka57ecqbo3tavsTzbFblZsz4NSXlvEbUehyAocr9lYtb98_abg39TYdQFOj5zoEISvVmNsX8Tw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Jagiellonia Białystok - Crystal Palace FC</title>
+  </programme>
+  <programme start="20261215180000 +0000" stop="20261215183500 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Atletico Madryt - Athletic Bilbao - sezon 2011/2012
+Twórcy programu przypominają finałowe mecze rozgrywek Ligi Europy. W każdym odcinku prezentowane jest inne starcie. Widzowie raz jeszcze zobaczą ich najważniejsze momenty, najpiękniejsze akcje, gole oraz parady bramkarzy.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Archiwalne finały Ligi Europy UEFA</title>
+  </programme>
+  <programme start="20261215183500 +0000" stop="20261215213000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">hokej</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Hokej: Liga Mistrzów - mecz: HC Davos - Adler Mannheim.</desc>
+    <icon src="https://iptv-epg.org/images/3xBNndv1jtXAJYj9I1fTKhH769LvmIHHrd6giaPlypOudf2b_eSdMsj4T1-W5E04_4KSOchcVAePddXvcQFQJn5lTNWKVBmY37QJH2CEGw" />
+    <title lang="pl">Hokej: Liga Mistrzów - mecz: HC Davos - Adler Mannheim</title>
+    <live />
+  </programme>
+  <programme start="20261215213000 +0000" stop="20261215223000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Magazyn Ligi Europy i Ligi Konferencji.</desc>
+    <icon src="https://iptv-epg.org/images/wSSpJTiV1RyxelhYIqzsiw7LRL0ylkLqZkb7_1e9ndf2_DTpFr-ve1AU5-G1GWiMu-ruQ8_mfbqEvtjI-jCY8FVgGvZccVxI59qSaWW9nQ" />
+    <title lang="pl">Magazyn Ligi Europy i Ligi Konferencji</title>
+  </programme>
+  <programme start="20261215223000 +0000" stop="20261216000000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216000000 +0000" stop="20261216013000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216013000 +0000" stop="20261216030000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216030000 +0000" stop="20261216043000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216043000 +0000" stop="20261216060000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216073000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216073000 +0000" stop="20261216090000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216090000 +0000" stop="20261216103000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216103000 +0000" stop="20261216120000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216120000 +0000" stop="20261216133000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216133000 +0000" stop="20261216150000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216150000 +0000" stop="20261216163000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216163000 +0000" stop="20261216174000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Magazyn Ligi Europy i Ligi Konferencji: Liga Europy/Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Magazyn Ligi Europy i Ligi Konferencji: Liga Europy/Konferencji UEFA</title>
+  </programme>
+  <programme start="20261216174000 +0000" stop="20261216195500 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Puchar Holandii - mecz 2. rundy: GVVV - Feyenoord Rotterdam.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Puchar Holandii - mecz 2. rundy: GVVV - Feyenoord Rotterdam</title>
+    <live />
+  </programme>
+  <programme start="20261216195500 +0000" stop="20261216223000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Puchar Holandii - mecz 2. rundy: PSV Eindhoven - Vitesse Arnhem.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Puchar Holandii - mecz 2. rundy: PSV Eindhoven - Vitesse Arnhem</title>
+    <live />
+  </programme>
+  <programme start="20261216223000 +0000" stop="20261217000000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217013000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Stade Rennais w Lidze Europy wygrało zaledwie jedno spotkanie. W drugiej kolejce pokonało OFI Kretę (2:1). Od tamtej pory zdołało zremisować z Juventusem i Olympiakosem, a także przegrać z NEC Nijmegen. Zespół Sebastiana Szymańskiego i Przemysława Frankowskiego przełamać się w europejskich pucharach spróbuje starciem z Dinamem Zagrzeb. Chorwacka drużyna miała walczyć o bezpośredni awans do 1/8 finału. Do pierwszej ósemki traci już 3 punkty i obecnie bije się o miejsce w fazie play-off.</desc>
+    <icon src="https://iptv-epg.org/images/OiVSm1DphuT5G5ABMk_1tYwmFCMVo9gmPQlShNFWHFH5PgM7hU0wfOE9SDWpnkGVihhY7okpg8vvy1cOIrjvRiLyeSuxEGZ8L8SgEg4IIg" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Stade Rennais FC - GNK Dinamo Zagrzeb</title>
+  </programme>
+  <programme start="20261217013000 +0000" stop="20261217030000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Od zaskakującej porażki 1:2 z Hajdukiem Split rozpoczęli swoje występy w Lidze Konferencji UEFA piłkarze AFC Ajaxu Amsterdam. Jeśli nie poradzili sobie z przeciętnymi Chorwatami, to jak zaprezentują się na tle solidnej Atalanty BC? Kibice z Amsterdamu są pełni obaw.</desc>
+    <icon src="https://iptv-epg.org/images/SB8XQwa41dUPvdvfs-0mNMKqcg9N_u2M8sEy_VXLLVHOydkWOHx5nKmXjxsACNFl4rjlZL9lsFowoQSA_U733AKN5OJ1ydZ3kBkePRqNFw" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - mecz: AFC Ajax Amsterdam - Atalanta BC</title>
+  </programme>
+  <programme start="20261217030000 +0000" stop="20261217043000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Duma Podlasia w pierwszej kolejce fazy ligowej Ligi Europy zmierzy się z Olympiakosem SFP. Jagiellonia Białystok awansowała do rozgrywek po zwycięskim dwumeczu z Iberią 1999 w finale kwalifikacji. W obu spotkaniach podopieczni Adriana Siemieńca okazali się lepsi, wygrywając 4:0 i 2:1. Grecki zespół walczył natomiast o Ligę Mistrzów, jednak na drodze do fazy głównej uległ NEC Nijmegen 1:2 i tym samym trafił do rozgrywek drugiej rangi w europejskich pucharach.</desc>
+    <icon src="https://iptv-epg.org/images/UzAqWDGCaUkNUariBxJHGKvBr7kuVInMka57ecqbo3tavsTzbFblZsz4NSXlvEbUehyAocr9lYtb98_abg39TYdQFOj5zoEISvVmNsX8Tw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Olympiakos SFP - Jagiellonia Białystok</title>
+  </programme>
+  <programme start="20261217043000 +0000" stop="20261217060000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Mistrz Polski rywalizację w fazie ligowej Ligi Europy rozpocznie od meczu z Crystal Palace FC. Angielski zespół w poprzednim sezonie potwierdził swoją klasę w europejskich pucharach, wygrywając Ligę Konferencji. Lech Poznań czeka więc wymagające starcie.</desc>
+    <icon src="https://iptv-epg.org/images/y_97D4MCz0mzbuxE90XM4UHAUbGeC7-bqM4KbPUtLY-DKUhj_bZsz3LjeYh6akbISVqbKWaGhbXS0NEkN8lZ7yE6_FyKe9QfGRHIlAXAlQ" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Crystal Palace FC - Lech Poznań</title>
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217073000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217073000 +0000" stop="20261217090000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217090000 +0000" stop="20261217103000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217103000 +0000" stop="20261217120000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217133000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217133000 +0000" stop="20261217150000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217150000 +0000" stop="20261217163000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217163000 +0000" stop="20261217183000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217183000 +0000" stop="20261217195000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA - studio.</desc>
+    <icon src="https://iptv-epg.org/images/wSSpJTiV1RyxelhYIqzsiw7LRL0ylkLqZkb7_1e9ndf2_DTpFr-ve1AU5-G1GWiMu-ruQ8_mfbqEvtjI-jCY8FVgGvZccVxI59qSaWW9nQ" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - studio</title>
+    <live />
+  </programme>
+  <programme start="20261217195000 +0000" stop="20261217220000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA - mecz: Atalanta BC - Mjällby AIF.</desc>
+    <icon src="https://iptv-epg.org/images/SB8XQwa41dUPvdvfs-0mNMKqcg9N_u2M8sEy_VXLLVHOydkWOHx5nKmXjxsACNFl4rjlZL9lsFowoQSA_U733AKN5OJ1ydZ3kBkePRqNFw" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - mecz: Atalanta BC - Mjällby AIF</title>
+    <live />
+  </programme>
+  <programme start="20261217220000 +0000" stop="20261217223000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA - studio.</desc>
+    <icon src="https://iptv-epg.org/images/wSSpJTiV1RyxelhYIqzsiw7LRL0ylkLqZkb7_1e9ndf2_DTpFr-ve1AU5-G1GWiMu-ruQ8_mfbqEvtjI-jCY8FVgGvZccVxI59qSaWW9nQ" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - studio</title>
+    <live />
+  </programme>
+  <programme start="20261217223000 +0000" stop="20261218000000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA - magazyn.</desc>
+    <icon src="https://iptv-epg.org/images/wSSpJTiV1RyxelhYIqzsiw7LRL0ylkLqZkb7_1e9ndf2_DTpFr-ve1AU5-G1GWiMu-ruQ8_mfbqEvtjI-jCY8FVgGvZccVxI59qSaWW9nQ" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - magazyn</title>
+    <live />
+  </programme>
+  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/wSSpJTiV1RyxelhYIqzsiw7LRL0ylkLqZkb7_1e9ndf2_DTpFr-ve1AU5-G1GWiMu-ruQ8_mfbqEvtjI-jCY8FVgGvZccVxI59qSaWW9nQ" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA</title>
+  </programme>
+  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/wSSpJTiV1RyxelhYIqzsiw7LRL0ylkLqZkb7_1e9ndf2_DTpFr-ve1AU5-G1GWiMu-ruQ8_mfbqEvtjI-jCY8FVgGvZccVxI59qSaWW9nQ" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA</title>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/wSSpJTiV1RyxelhYIqzsiw7LRL0ylkLqZkb7_1e9ndf2_DTpFr-ve1AU5-G1GWiMu-ruQ8_mfbqEvtjI-jCY8FVgGvZccVxI59qSaWW9nQ" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA</title>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218073000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA - studio.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - studio</title>
+  </programme>
+  <programme start="20261218073000 +0000" stop="20261218093000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA - mecz: Atalanta BC - Mjällby AIF.</desc>
+    <icon src="https://iptv-epg.org/images/SB8XQwa41dUPvdvfs-0mNMKqcg9N_u2M8sEy_VXLLVHOydkWOHx5nKmXjxsACNFl4rjlZL9lsFowoQSA_U733AKN5OJ1ydZ3kBkePRqNFw" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - mecz: Atalanta BC - Mjällby AIF</title>
+  </programme>
+  <programme start="20261218093000 +0000" stop="20261218100000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA - studio.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - studio</title>
+  </programme>
+  <programme start="20261218100000 +0000" stop="20261218110000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA</title>
+  </programme>
+  <programme start="20261218110000 +0000" stop="20261218130000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA</title>
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218150000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA</title>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA</title>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218180000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA</title>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA</title>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218220000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA</title>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261219000000 +0000" channel="PolsatSportPremium1.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA</title>
+  </programme>
+  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Dzięki ostatnim zwycięstwom nad Bayerem i Lewskim Marsylia wróciła do gry o awans do fazy play-off Ligi Konferencji. Czy ekipa OM pójdzie za ciosem w konfrontacji z fatalnie dysponowaną w pucharach Celtą?</desc>
+    <icon src="https://iptv-epg.org/images/_6zuPYK0Xszts1tiUeu725LqpOjOWJsmQzvepqhShkDkLMtvvTkGqrsFvtGnjvWjPCnRTYVIOlFTD3mP8Xe6wOh6eb7PGkqgfz7Oyiaj5A" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Olympique Marsylia - Celta Vigo</title>
+  </programme>
+  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Milan w Lidze Europy wciąż nie wygrał na San Siro. Na własnym obiekcie rozegrał 2 spotkania, które przegrał z Benficą (0:2) i Ferencvarosem (0:2). Pierwszą wygraną zanotować może w starciu z rozczarowującym w tym sezonie Sunderlandem. W Premier League Czarne Koty biją się o utrzymanie, a w europejskich pucharach zgubiły punkty w potyczkach z Lechem i Jagiellonią (1:1), a także przegrały z Dinamem Zagrzeb (0:2).</desc>
+    <icon src="https://iptv-epg.org/images/P5FzAdQgzz5HsA_-p4CPYhhfrLXc-tBtV6URVPDqCNSWsOS8_H8LwzZlgxvnYbcAp3mmyiPVn2UrDKtjiNPxYwdJW__YwwMVAqvsUPyx0w" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: AC Milan - Sunderland AFC</title>
+  </programme>
+  <programme start="20261213060000 +0000" stop="20261213090000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">wyścigi konne</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Wyścigi konne: Longines Hong Kong International Races.</desc>
+    <icon src="https://iptv-epg.org/images/b_Cja2UZt6zRHg_uEAxcb4jbtw7o8J-K7E2JmpauElolEQza6B728OVogfkDWrVMcdmAqMiE1crJ_zV-cu7JjkoE7cogQgLhsp3PwYHKJg" />
+    <title lang="pl">Wyścigi konne: Longines Hong Kong International Races</title>
+    <live />
+  </programme>
+  <programme start="20261213090000 +0000" stop="20261213111000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">SL Benfica w poprzedniej kolejce poniosła pierwszą porażkę w tym sezonie Ligi Europy, ulegając FC Viktorii Pilzno aż 0:4. W następnym meczu portugalska ekipa zawalczy z OFI Kreta FC. Grecy również w ostatnim spotkaniu musieli uznać wyższość rywala - Anderlecht pokonał ich 3:1.</desc>
+    <icon src="https://iptv-epg.org/images/U4I7r_F2na0x05NelpdEFmdcA6VdoNJ0j71a-aSjBfzXAgcGlmIo-85-6kJCAWPpKEYbU2T1eR1PoQ3rFTE-e59iuYtpY-_qiXsoOfklsw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: SL Benfica - OFI Kreta FC</title>
+  </programme>
+  <programme start="20261213111000 +0000" stop="20261213135500 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga holenderska - mecz: PSV Eindhoven - SC Telstar.</desc>
+    <icon src="https://iptv-epg.org/images/hZV3ocGU2UItsAawWx9rfMujmMn7GtDKhh3HG0decYprgkNx7mjmFWusCC0IoUOeVs4PwMIFViRlsaZikcB6cl4qyNs2apW46xdlsMYw5g" />
+    <title lang="pl">Piłka nożna: Liga holenderska - mecz: PSV Eindhoven - SC Telstar</title>
+    <live />
+  </programme>
+  <programme start="20261213135500 +0000" stop="20261213160000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga włoska - mecz: Inter Mediolan - Torino FC.</desc>
+    <icon src="https://iptv-epg.org/images/rDHk-Iy29Lh4u5I9AJ5HjC-stSxqGaxJCBMpq0Q6zcosv5n-u1D8t5C6564Bs2zi3ntgOoDcMrvJCk8jOoOVeVZq2jDYjthqjRLGCRug2Q" />
+    <title lang="pl">Piłka nożna: Liga włoska - mecz: Inter Mediolan - Torino FC</title>
+    <live />
+  </programme>
+  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Milan w Lidze Europy wciąż nie wygrał na San Siro. Na własnym obiekcie rozegrał 2 spotkania, które przegrał z Benficą (0:2) i Ferencvarosem (0:2). Pierwszą wygraną zanotować może w starciu z rozczarowującym w tym sezonie Sunderlandem. W Premier League Czarne Koty biją się o utrzymanie, a w europejskich pucharach zgubiły punkty w potyczkach z Lechem i Jagiellonią (1:1), a także przegrały z Dinamem Zagrzeb (0:2).</desc>
+    <icon src="https://iptv-epg.org/images/P5FzAdQgzz5HsA_-p4CPYhhfrLXc-tBtV6URVPDqCNSWsOS8_H8LwzZlgxvnYbcAp3mmyiPVn2UrDKtjiNPxYwdJW__YwwMVAqvsUPyx0w" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: AC Milan - Sunderland AFC</title>
+  </programme>
+  <programme start="20261213180000 +0000" stop="20261213190000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">sporty plażowe</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Siatkówka plażowa: Turniej World Beach Pro Tour Elite 16 w Itapemie - mecz o 3. miejsce kobiet.</desc>
+    <icon src="https://iptv-epg.org/images/N-Ejfnw4aT9QcCk5rqVasyYEpi1OIGOGBKWF6W6l3d2KUbqMRXr2Z0W1y25oN6xIUx4UqQufgLVVXhebZUQTGb63-rSuTx-oOnyffFilRQ" />
+    <title lang="pl">Siatkówka plażowa: Turniej World Beach Pro Tour Elite 16 w Itapemie - mecz o 3. miejsce kobiet</title>
+    <live />
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213200000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">sporty plażowe</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Siatkówka plażowa: Turniej World Beach Pro Tour Elite 16 w Itapemie - mecz o 3. miejsce mężczyzn.</desc>
+    <icon src="https://iptv-epg.org/images/mdFFPxbAIGPOa8_tvC6C106vP-oK7qrF2hoKa9wQvh0CIEvuQ5cG4Rv1uDnuVjQxhV-epzCOP3X6hdW2ITwbN6blupiVHZcKP-kx_IPCeQ" />
+    <title lang="pl">Siatkówka plażowa: Turniej World Beach Pro Tour Elite 16 w Itapemie - mecz o 3. miejsce mężczyzn</title>
+    <live />
+  </programme>
+  <programme start="20261213200000 +0000" stop="20261213210000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">sporty plażowe</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Siatkówka plażowa: Turniej World Beach Pro Tour Elite 16 w Itapemie - mecz finałowy mężczyzn.</desc>
+    <icon src="https://iptv-epg.org/images/N-Ejfnw4aT9QcCk5rqVasyYEpi1OIGOGBKWF6W6l3d2KUbqMRXr2Z0W1y25oN6xIUx4UqQufgLVVXhebZUQTGb63-rSuTx-oOnyffFilRQ" />
+    <title lang="pl">Siatkówka plażowa: Turniej World Beach Pro Tour Elite 16 w Itapemie - mecz finałowy mężczyzn</title>
+    <live />
+  </programme>
+  <programme start="20261213210000 +0000" stop="20261213220000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">sporty plażowe</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Siatkówka plażowa: Turniej World Beach Pro Tour Elite 16 w Itapemie - mecz finałowy kobiet.</desc>
+    <icon src="https://iptv-epg.org/images/N-Ejfnw4aT9QcCk5rqVasyYEpi1OIGOGBKWF6W6l3d2KUbqMRXr2Z0W1y25oN6xIUx4UqQufgLVVXhebZUQTGb63-rSuTx-oOnyffFilRQ" />
+    <title lang="pl">Siatkówka plażowa: Turniej World Beach Pro Tour Elite 16 w Itapemie - mecz finałowy kobiet</title>
+    <live />
+  </programme>
+  <programme start="20261213220000 +0000" stop="20261213223000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">sporty plażowe</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Siatkówka plażowa: Turniej World Beach Pro Tour Elite 16 w Itapemie - ceremonia medalowa.</desc>
+    <icon src="https://iptv-epg.org/images/N-Ejfnw4aT9QcCk5rqVasyYEpi1OIGOGBKWF6W6l3d2KUbqMRXr2Z0W1y25oN6xIUx4UqQufgLVVXhebZUQTGb63-rSuTx-oOnyffFilRQ" />
+    <title lang="pl">Siatkówka plażowa: Turniej World Beach Pro Tour Elite 16 w Itapemie - ceremonia medalowa</title>
+    <live />
+  </programme>
+  <programme start="20261213223000 +0000" stop="20261214000000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Dziennikarze Polsatu Sport rozmawiają z zaproszonymi gośćmi na tematy związane z piłką nożną. W każdym odcinku widzowie zobaczą wywiady z gwiazdami rodzimego futbolu, sondy wśród kibiców, przegląd piłkarskich wydarzeń tygodnia, najładniejsze gole oraz zapowiedzi nadchodzących wydarzeń.</desc>
+    <icon src="https://iptv-epg.org/images/Y1xuAvy-764mKo3w8ask_rVhPSGcpULljntjM4sd5VKdxQgk6LmYv5WdfY_dRuMDKEh5wlIaQEqil5iOC5JrUkfWiOv0t0wo4DY-ZC0h4w" />
+    <title lang="pl">Cafe Futbol</title>
+  </programme>
+  <programme start="20261214000000 +0000" stop="20261214020000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Juventus FC prezentuje dobrą formę w fazie ligowej Ligi Europy. Po pięciu kolejkach Stara Dama pozostaje niepokonana i ma na koncie 13 punktów. W kolejnym spotkaniu zmierzy się z Hapoelem Beer Shevą, który do tej pory zdobył zaledwie jedno oczko.</desc>
+    <icon src="https://iptv-epg.org/images/rmii6ICxNAl0e0Aig0ygo9KEMjsjai8hcmDI_WTECFDb9d1435sMRXNSG_DMtEIJ09RkJUUADI_YcaSuPKVBE6CMrUsW7ZpjvgVeIUTmMg" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Hapoel Beer Sheva FC - Juventus FC</title>
+  </programme>
+  <programme start="20261214020000 +0000" stop="20261214040000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Milan w Lidze Europy wciąż nie wygrał na San Siro. Na własnym obiekcie rozegrał 2 spotkania, które przegrał z Benficą (0:2) i Ferencvarosem (0:2). Pierwszą wygraną zanotować może w starciu z rozczarowującym w tym sezonie Sunderlandem. W Premier League Czarne Koty biją się o utrzymanie, a w europejskich pucharach zgubiły punkty w potyczkach z Lechem i Jagiellonią (1:1), a także przegrały z Dinamem Zagrzeb (0:2).</desc>
+    <icon src="https://iptv-epg.org/images/P5FzAdQgzz5HsA_-p4CPYhhfrLXc-tBtV6URVPDqCNSWsOS8_H8LwzZlgxvnYbcAp3mmyiPVn2UrDKtjiNPxYwdJW__YwwMVAqvsUPyx0w" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: AC Milan - Sunderland AFC</title>
+  </programme>
+  <programme start="20261214040000 +0000" stop="20261214060000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">SL Benfica w poprzedniej kolejce poniosła pierwszą porażkę w tym sezonie Ligi Europy, ulegając FC Viktorii Pilzno aż 0:4. W następnym meczu portugalska ekipa zawalczy z OFI Kreta FC. Grecy również w ostatnim spotkaniu musieli uznać wyższość rywala - Anderlecht pokonał ich 3:1.</desc>
+    <icon src="https://iptv-epg.org/images/U4I7r_F2na0x05NelpdEFmdcA6VdoNJ0j71a-aSjBfzXAgcGlmIo-85-6kJCAWPpKEYbU2T1eR1PoQ3rFTE-e59iuYtpY-_qiXsoOfklsw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: SL Benfica - OFI Kreta FC</title>
+  </programme>
+  <programme start="20261214060000 +0000" stop="20261214073000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Aston Villa - Legia Warszawa - 30.11.2023 - mecz grupowy - sezon 2023/2024
+Archiwum Ligi Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/wSSpJTiV1RyxelhYIqzsiw7LRL0ylkLqZkb7_1e9ndf2_DTpFr-ve1AU5-G1GWiMu-ruQ8_mfbqEvtjI-jCY8FVgGvZccVxI59qSaWW9nQ" />
+    <title lang="pl">Archiwum Ligi Konferencji UEFA</title>
+  </programme>
+  <programme start="20261214073000 +0000" stop="20261214090000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Odense - Wisła Kraków 01.12.2011 - sezon 2011/2012
+W programie widzowie zobaczą fragmenty pamiętnych spotkań rozegranych w ramach rozgrywek Ligi Europy UEFA. Od sezonu 2009/2010 roku rozgrywki te zastąpiły dotychczasowy Puchar UEFA. Autorzy szczególną uwagę zwracają na mecze z udziałem polskich klubów. Pierwszą drużyną z Polski, która wywalczyła prawo gry w fazie grupowej LE, był Lech Poznań, później sztuka ta udała się także Wiśle Kraków i Legii Warszawa. Największym sukcesem, jak dotąd był awans do 1/16 finału Lecha w sezonie 2010/2011, Legii i Wisły w sezonie 2011/2012 oraz Legii Warszawa w sezonie 2014/2015.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Archiwum Ligi Europy UEFA</title>
+  </programme>
+  <programme start="20261214090000 +0000" stop="20261214103000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Duma Podlasia spróbuje pomścić Lecha, który przegrał z Crystal Palace 0:4. By zaskoczyć reprezentanta Premier League, musi zagrać co najmniej tak jak w meczu z Fiorentiną w ubiegłym sezonie zakończonym wynikiem 4:2.</desc>
+    <icon src="https://iptv-epg.org/images/UzAqWDGCaUkNUariBxJHGKvBr7kuVInMka57ecqbo3tavsTzbFblZsz4NSXlvEbUehyAocr9lYtb98_abg39TYdQFOj5zoEISvVmNsX8Tw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Jagiellonia Białystok - Crystal Palace FC</title>
+  </programme>
+  <programme start="20261214103000 +0000" stop="20261214120000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Kolejorzowi nie wiedzie się w Lidze Europy. Przed nim starcie z węgierskim Ferencvarosem, pogromcą Górnika Zabrze w eliminacjach. Zespół z Budapesztu po pięciu kolejkach miał na koncie aż trzynaście punktów.</desc>
+    <icon src="https://iptv-epg.org/images/y_97D4MCz0mzbuxE90XM4UHAUbGeC7-bqM4KbPUtLY-DKUhj_bZsz3LjeYh6akbISVqbKWaGhbXS0NEkN8lZ7yE6_FyKe9QfGRHIlAXAlQ" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Lech Poznań - Ferencvárosi TC</title>
+  </programme>
+  <programme start="20261214120000 +0000" stop="20261214133000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Legia Warszawa - AZ Alkmaar - mecz grupowy - sezon 2023/2024
+Archiwum Ligi Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/MtZuxjlXGVV85BRVhLK7oyDyr4KlwLtqvm2TRZ5w51XY8wJ62zyRJ_PtTGVRCTYJgeGFurOGAB7yjIk4IBdbyOraNs4H1sdPE3XeXqH45Q" />
+    <title lang="pl">Archiwum Ligi Konferencji UEFA</title>
+  </programme>
+  <programme start="20261214133000 +0000" stop="20261214150000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Wisła Kraków - Twente 14.12.2011 - sezon 2011/2012
+W programie widzowie zobaczą fragmenty pamiętnych spotkań rozegranych w ramach rozgrywek Ligi Europy UEFA. Od sezonu 2009/2010 roku rozgrywki te zastąpiły dotychczasowy Puchar UEFA. Autorzy szczególną uwagę zwracają na mecze z udziałem polskich klubów. Pierwszą drużyną z Polski, która wywalczyła prawo gry w fazie grupowej LE, był Lech Poznań, później sztuka ta udała się także Wiśle Kraków i Legii Warszawa. Największym sukcesem, jak dotąd był awans do 1/16 finału Lecha w sezonie 2010/2011, Legii i Wisły w sezonie 2011/2012 oraz Legii Warszawa w sezonie 2014/2015.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Archiwum Ligi Europy UEFA</title>
+  </programme>
+  <programme start="20261214150000 +0000" stop="20261214163000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Molde FK - Legia Warszawa - 15.02.2024 - 1/16 finału - sezon 2023/2024 - 1. mecz
+Archiwum Ligi Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/MtZuxjlXGVV85BRVhLK7oyDyr4KlwLtqvm2TRZ5w51XY8wJ62zyRJ_PtTGVRCTYJgeGFurOGAB7yjIk4IBdbyOraNs4H1sdPE3XeXqH45Q" />
+    <title lang="pl">Archiwum Ligi Konferencji UEFA</title>
+  </programme>
+  <programme start="20261214163000 +0000" stop="20261214173000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Magazyn Ligi Europy i Ligi Konferencji.</desc>
+    <icon src="https://iptv-epg.org/images/wSSpJTiV1RyxelhYIqzsiw7LRL0ylkLqZkb7_1e9ndf2_DTpFr-ve1AU5-G1GWiMu-ruQ8_mfbqEvtjI-jCY8FVgGvZccVxI59qSaWW9nQ" />
+    <title lang="pl">Magazyn Ligi Europy i Ligi Konferencji</title>
+  </programme>
+  <programme start="20261214173000 +0000" stop="20261214190000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Duma Podlasia spróbuje pomścić Lecha, który przegrał z Crystal Palace 0:4. By zaskoczyć reprezentanta Premier League, musi zagrać co najmniej tak jak w meczu z Fiorentiną w ubiegłym sezonie zakończonym wynikiem 4:2.</desc>
+    <icon src="https://iptv-epg.org/images/UzAqWDGCaUkNUariBxJHGKvBr7kuVInMka57ecqbo3tavsTzbFblZsz4NSXlvEbUehyAocr9lYtb98_abg39TYdQFOj5zoEISvVmNsX8Tw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Jagiellonia Białystok - Crystal Palace FC</title>
+  </programme>
+  <programme start="20261214190000 +0000" stop="20261214203000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Kolejorzowi nie wiedzie się w Lidze Europy. Przed nim starcie z węgierskim Ferencvarosem, pogromcą Górnika Zabrze w eliminacjach. Zespół z Budapesztu po pięciu kolejkach miał na koncie aż trzynaście punktów.</desc>
+    <icon src="https://iptv-epg.org/images/y_97D4MCz0mzbuxE90XM4UHAUbGeC7-bqM4KbPUtLY-DKUhj_bZsz3LjeYh6akbISVqbKWaGhbXS0NEkN8lZ7yE6_FyKe9QfGRHIlAXAlQ" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Lech Poznań - Ferencvárosi TC</title>
+  </programme>
+  <programme start="20261214203000 +0000" stop="20261214220000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Legia Warszawa - Molde FK - 22.02.2024 - 1/16 finału - sezon 2023/2024 - 2. mecz
+Archiwum Ligi Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/wSSpJTiV1RyxelhYIqzsiw7LRL0ylkLqZkb7_1e9ndf2_DTpFr-ve1AU5-G1GWiMu-ruQ8_mfbqEvtjI-jCY8FVgGvZccVxI59qSaWW9nQ" />
+    <title lang="pl">Archiwum Ligi Konferencji UEFA</title>
+  </programme>
+  <programme start="20261214220000 +0000" stop="20261214233000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Zarówno Bayer 04 Leverkusen, jak i Beşiktaş JK dobrze spisywały się w dotychczasowych meczach fazy ligowej Ligi Europy. Obie ekipy zajmują miejsca w pierwszej ósemce i ich celem jest pozostanie w czołówce. Kto dziś będzie lepszy?</desc>
+    <icon src="https://iptv-epg.org/images/UIww4bdm425P6ai5-GJa8ifvRTp-dLWZp8xq_NW3FDTuU89w-paTNhasPAiyb_dlv_fhuCQzQA6X7xgwawiTqKN8Z_xZzDxeYvRDglmj5g" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Bayer 04 Leverkusen - Beşiktaş JK</title>
+  </programme>
+  <programme start="20261214233000 +0000" stop="20261215010000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Sparta Praga wciąż liczy się w grze o awans do fazy play-off Ligi Konferencji. By wskoczyć do top 24 rozgrywek, drużyna ze stolicy Czech musi jednak pokonać FC Salzburg. Wicemistrz Austrii jest podbudowany ostatnim zwycięstwem nad Araratem (2:0).</desc>
+    <icon src="https://iptv-epg.org/images/dddGc13h2iOpPjR_wqX9tOY4DS22EH-lyBX8XogooIm-VzLKZxAsc3UmMIQ8cyVNoomcnt7BwaIFqSD8nKshpB-fr0kHHPqLSWVK0_IhSg" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: FC Salzburg - AC Sparta Praga</title>
+  </programme>
+  <programme start="20261215010000 +0000" stop="20261215023000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">SL Benfica w poprzedniej kolejce poniosła pierwszą porażkę w tym sezonie Ligi Europy, ulegając FC Viktorii Pilzno aż 0:4. W następnym meczu portugalska ekipa zawalczy z OFI Kreta FC. Grecy również w ostatnim spotkaniu musieli uznać wyższość rywala - Anderlecht pokonał ich 3:1.</desc>
+    <icon src="https://iptv-epg.org/images/U4I7r_F2na0x05NelpdEFmdcA6VdoNJ0j71a-aSjBfzXAgcGlmIo-85-6kJCAWPpKEYbU2T1eR1PoQ3rFTE-e59iuYtpY-_qiXsoOfklsw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: SL Benfica - OFI Kreta FC</title>
+  </programme>
+  <programme start="20261215023000 +0000" stop="20261215040000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Legia Warszawa - Molde FK - 22.02.2024 - 1/16 finału - sezon 2023/2024 - 2. mecz
+Archiwum Ligi Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Archiwum Ligi Konferencji UEFA</title>
+  </programme>
+  <programme start="20261215040000 +0000" stop="20261215053000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Dość niespodziewanie AFC Bournemouth z kompletem punktów lideruje reszcie stawki w Lidze Europy. Wisienki chcą podtrzymać znakomitą serię i pokonać FC Viktorię Pilzno. Czesi jednak nie będą łatwymi przeciwnikami. W dwóch ostatnich meczach LE triumfowali.</desc>
+    <icon src="https://iptv-epg.org/images/uCce_kGNr1ErUi6Cj38J5ezjSnW-u5hH-_4zyToqDBcHP7s_0bccaS4uzn2KywkxTS7wRm4Kxuvynywc7ZTkAWtvby0mIEt3A0pN2rEAaA" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: AFC Bournemouth - FC Viktoria Pilzno</title>
+  </programme>
+  <programme start="20261215053000 +0000" stop="20261215060000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Atleci to magazyn dla wszystkich, którzy kochają sport. Zarówno dla tych, którzy lubią go oglądać jak i dla tych, którzy preferują czynne uprawianie sportu. W programie relacje z imprez, rozmowy z gwiazdami, a także praktyczne porady, ciekawi ludzie i wyjątkowe miejsca na sportowej mapie Polski.</desc>
+    <icon src="https://iptv-epg.org/images/wy1U7ok30X0697kgu1mfBcfkQETYtuPtvnrphVb7_u8OmmrEWClPg7ggu55IyyXdDqQOM4nXPV3Qm9xBK4ORFlcAOBcmnB_eEUo0tsg2fQ" />
+    <title lang="pl">Atleci</title>
+  </programme>
+  <programme start="20261215060000 +0000" stop="20261215073000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Juventus FC prezentuje dobrą formę w fazie ligowej Ligi Europy. Po pięciu kolejkach Stara Dama pozostaje niepokonana i ma na koncie 13 punktów. W kolejnym spotkaniu zmierzy się z Hapoelem Beer Shevą, który do tej pory zdobył zaledwie jedno oczko.</desc>
+    <icon src="https://iptv-epg.org/images/rmii6ICxNAl0e0Aig0ygo9KEMjsjai8hcmDI_WTECFDb9d1435sMRXNSG_DMtEIJ09RkJUUADI_YcaSuPKVBE6CMrUsW7ZpjvgVeIUTmMg" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Hapoel Beer Sheva FC - Juventus FC</title>
+  </programme>
+  <programme start="20261215073000 +0000" stop="20261215090000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Dzięki ostatnim zwycięstwom nad Bayerem i Lewskim Marsylia wróciła do gry o awans do fazy play-off Ligi Konferencji. Czy ekipa OM pójdzie za ciosem w konfrontacji z fatalnie dysponowaną w pucharach Celtą?</desc>
+    <icon src="https://iptv-epg.org/images/_6zuPYK0Xszts1tiUeu725LqpOjOWJsmQzvepqhShkDkLMtvvTkGqrsFvtGnjvWjPCnRTYVIOlFTD3mP8Xe6wOh6eb7PGkqgfz7Oyiaj5A" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Olympique Marsylia - Celta Vigo</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215103000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Aston Villa - Legia Warszawa - 30.11.2023 - mecz grupowy - sezon 2023/2024
+Archiwum Ligi Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/wSSpJTiV1RyxelhYIqzsiw7LRL0ylkLqZkb7_1e9ndf2_DTpFr-ve1AU5-G1GWiMu-ruQ8_mfbqEvtjI-jCY8FVgGvZccVxI59qSaWW9nQ" />
+    <title lang="pl">Archiwum Ligi Konferencji UEFA</title>
+  </programme>
+  <programme start="20261215103000 +0000" stop="20261215120000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215133000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Legia Warszawa - AZ Alkmaar - mecz grupowy - sezon 2023/2024
+Archiwum Ligi Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/MtZuxjlXGVV85BRVhLK7oyDyr4KlwLtqvm2TRZ5w51XY8wJ62zyRJ_PtTGVRCTYJgeGFurOGAB7yjIk4IBdbyOraNs4H1sdPE3XeXqH45Q" />
+    <title lang="pl">Archiwum Ligi Konferencji UEFA</title>
+  </programme>
+  <programme start="20261215133000 +0000" stop="20261215150000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215165000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Duma Podlasia musi otrząsnąć się po porażce z Lewskim Sofia 0:1 i stawić czoło ekipie Czarnych Kotów. W październiku Lech Poznań zremisował przed własną publicznością z Sunderlandem 1:1. Jagiellonia nie chce być gorsza. Czeka ją jednak trudniejsze zadanie niż mistrza Polski, gdyż zagra na wyjeździe.</desc>
+    <icon src="https://iptv-epg.org/images/UzAqWDGCaUkNUariBxJHGKvBr7kuVInMka57ecqbo3tavsTzbFblZsz4NSXlvEbUehyAocr9lYtb98_abg39TYdQFOj5zoEISvVmNsX8Tw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Sunderland AFC - Jagiellonia Białystok</title>
+  </programme>
+  <programme start="20261215165000 +0000" stop="20261215193000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">hokej</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Hokej: Liga Mistrzów - rewanżowy mecz ćwierćfinałowy: HC Dynamo Pardubice - Eisbären Berlin.</desc>
+    <icon src="https://iptv-epg.org/images/tF5yUh-6HKetHW0MpDO2BctsFfBmzdJHHmSebC69Sw6XWJN0Dwj25sKP3JaO4qB1a611gD2bfrBrH6ioa3ggAyYBXySshYviNyFqBFSaVw" />
+    <title lang="pl">Hokej: Liga Mistrzów - rewanżowy mecz ćwierćfinałowy: HC Dynamo Pardubice - Eisbären Berlin</title>
+    <live />
+  </programme>
+  <programme start="20261215193000 +0000" stop="20261215203000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Magazyn Ligi Europy i Ligi Konferencji.</desc>
+    <icon src="https://iptv-epg.org/images/MtZuxjlXGVV85BRVhLK7oyDyr4KlwLtqvm2TRZ5w51XY8wJ62zyRJ_PtTGVRCTYJgeGFurOGAB7yjIk4IBdbyOraNs4H1sdPE3XeXqH45Q" />
+    <title lang="pl">Magazyn Ligi Europy i Ligi Konferencji</title>
+  </programme>
+  <programme start="20261215203000 +0000" stop="20261215220000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Molde FK - Legia Warszawa - 15.02.2024 - 1/16 finału - sezon 2023/2024 - 1. mecz
+Archiwum Ligi Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/MtZuxjlXGVV85BRVhLK7oyDyr4KlwLtqvm2TRZ5w51XY8wJ62zyRJ_PtTGVRCTYJgeGFurOGAB7yjIk4IBdbyOraNs4H1sdPE3XeXqH45Q" />
+    <title lang="pl">Archiwum Ligi Konferencji UEFA</title>
+  </programme>
+  <programme start="20261215220000 +0000" stop="20261215233000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261215233000 +0000" stop="20261216010000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216010000 +0000" stop="20261216023000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216023000 +0000" stop="20261216040000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Mistrz Polski rywalizację w fazie ligowej Ligi Europy rozpocznie od meczu z Crystal Palace FC. Angielski zespół w poprzednim sezonie potwierdził swoją klasę w europejskich pucharach, wygrywając Ligę Konferencji. Lech Poznań czeka więc wymagające starcie.</desc>
+    <icon src="https://iptv-epg.org/images/y_97D4MCz0mzbuxE90XM4UHAUbGeC7-bqM4KbPUtLY-DKUhj_bZsz3LjeYh6akbISVqbKWaGhbXS0NEkN8lZ7yE6_FyKe9QfGRHIlAXAlQ" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Crystal Palace FC - Lech Poznań</title>
+  </programme>
+  <programme start="20261216040000 +0000" stop="20261216053000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Na starcie fazy ligowej Ligi Europy Białostoczanie ulegli Olympiakosowi w Pireusie 1:2. W spotkaniu z mistrzem Armenii spróbują pójść śladem Sparty Praga, która miesiąc temu pokonała tego przeciwnika 4:1. Nie należy go jednak lekceważyć. Klub regularnie występuje w europejskich pucharach i potrafi sprawiać problemy faworytom.</desc>
+    <icon src="https://iptv-epg.org/images/UzAqWDGCaUkNUariBxJHGKvBr7kuVInMka57ecqbo3tavsTzbFblZsz4NSXlvEbUehyAocr9lYtb98_abg39TYdQFOj5zoEISvVmNsX8Tw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Jagiellonia Białystok - FC Ararat-Armenia</title>
+  </programme>
+  <programme start="20261216053000 +0000" stop="20261216060000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Atleci to magazyn dla wszystkich, którzy kochają sport. Zarówno dla tych, którzy lubią go oglądać jak i dla tych, którzy preferują czynne uprawianie sportu. W programie relacje z imprez, rozmowy z gwiazdami, a także praktyczne porady, ciekawi ludzie i wyjątkowe miejsca na sportowej mapie Polski.</desc>
+    <icon src="https://iptv-epg.org/images/wy1U7ok30X0697kgu1mfBcfkQETYtuPtvnrphVb7_u8OmmrEWClPg7ggu55IyyXdDqQOM4nXPV3Qm9xBK4ORFlcAOBcmnB_eEUo0tsg2fQ" />
+    <title lang="pl">Atleci</title>
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216073000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Kolejorz przekonał się już, jak trudno zdobywa się punkty w Lidze Europy. Czy wyciągnął wnioski z porażki 0:4 z Crystal Palace? Tego dowiemy się podczas jego meczu z czołową drużyną niemieckiej ekstraklasy. Aptekarzy da się pokonać, co w pierwszej kolejce Bundesligi udowodnił beniaminek, SV 07 Elversberg.</desc>
+    <icon src="https://iptv-epg.org/images/y_97D4MCz0mzbuxE90XM4UHAUbGeC7-bqM4KbPUtLY-DKUhj_bZsz3LjeYh6akbISVqbKWaGhbXS0NEkN8lZ7yE6_FyKe9QfGRHIlAXAlQ" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Lech Poznań - Bayer 04 Leverkusen</title>
+  </programme>
+  <programme start="20261216073000 +0000" stop="20261216090000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Na starcie fazy ligowej Ligi Europy Białostoczanie ulegli Olympiakosowi w Pireusie 1:2. W spotkaniu z mistrzem Armenii spróbują pójść śladem Sparty Praga, która miesiąc temu pokonała tego przeciwnika 4:1. Nie należy go jednak lekceważyć. Klub regularnie występuje w europejskich pucharach i potrafi sprawiać problemy faworytom.</desc>
+    <icon src="https://iptv-epg.org/images/UzAqWDGCaUkNUariBxJHGKvBr7kuVInMka57ecqbo3tavsTzbFblZsz4NSXlvEbUehyAocr9lYtb98_abg39TYdQFOj5zoEISvVmNsX8Tw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Jagiellonia Białystok - FC Ararat-Armenia</title>
+  </programme>
+  <programme start="20261216090000 +0000" stop="20261216103000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Legia Warszawa - AZ Alkmaar - mecz grupowy - sezon 2023/2024
+Archiwum Ligi Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Archiwum Ligi Konferencji UEFA</title>
+  </programme>
+  <programme start="20261216103000 +0000" stop="20261216120000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216120000 +0000" stop="20261216133000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Duma Podlasia musi otrząsnąć się po porażce z Lewskim Sofia 0:1 i stawić czoło ekipie Czarnych Kotów. W październiku Lech Poznań zremisował przed własną publicznością z Sunderlandem 1:1. Jagiellonia nie chce być gorsza. Czeka ją jednak trudniejsze zadanie niż mistrza Polski, gdyż zagra na wyjeździe.</desc>
+    <icon src="https://iptv-epg.org/images/UzAqWDGCaUkNUariBxJHGKvBr7kuVInMka57ecqbo3tavsTzbFblZsz4NSXlvEbUehyAocr9lYtb98_abg39TYdQFOj5zoEISvVmNsX8Tw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Sunderland AFC - Jagiellonia Białystok</title>
+  </programme>
+  <programme start="20261216133000 +0000" stop="20261216150000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Odense - Wisła Kraków 01.12.2011 - sezon 2011/2012
+W programie widzowie zobaczą fragmenty pamiętnych spotkań rozegranych w ramach rozgrywek Ligi Europy UEFA. Od sezonu 2009/2010 roku rozgrywki te zastąpiły dotychczasowy Puchar UEFA. Autorzy szczególną uwagę zwracają na mecze z udziałem polskich klubów. Pierwszą drużyną z Polski, która wywalczyła prawo gry w fazie grupowej LE, był Lech Poznań, później sztuka ta udała się także Wiśle Kraków i Legii Warszawa. Największym sukcesem, jak dotąd był awans do 1/16 finału Lecha w sezonie 2010/2011, Legii i Wisły w sezonie 2011/2012 oraz Legii Warszawa w sezonie 2014/2015.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Archiwum Ligi Europy UEFA</title>
+  </programme>
+  <programme start="20261216150000 +0000" stop="20261216163000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Molde FK - Legia Warszawa - 15.02.2024 - 1/16 finału - sezon 2023/2024 - 1. mecz
+Archiwum Ligi Konferencji UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/wSSpJTiV1RyxelhYIqzsiw7LRL0ylkLqZkb7_1e9ndf2_DTpFr-ve1AU5-G1GWiMu-ruQ8_mfbqEvtjI-jCY8FVgGvZccVxI59qSaWW9nQ" />
+    <title lang="pl">Archiwum Ligi Konferencji UEFA</title>
+  </programme>
+  <programme start="20261216163000 +0000" stop="20261216172500 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Women's Super League.</desc>
     <icon src="https://iptv-epg.org/images/uRTjN1D30xeJ04doWwgiNcOJWpal7zGkXDECTnFAgjIZqo9vgbF52b1e_dAQUAEFFj4la6tTKWLlxj8wpzIWv68261sl9kOMSsDEDTARVg" />
-    <title lang="pl">Brak zaplanowanych transmisji sportowych</title>
+    <title lang="pl">Women's Super League</title>
+  </programme>
+  <programme start="20261216172500 +0000" stop="20261216193000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga saudyjska - mecz: Al-Fayha FC - Al-Nassr FC.</desc>
+    <icon src="https://iptv-epg.org/images/H6Y_6AGwp3W56gqGHEB_zEn5_vh6RBt0XSNPwoDn9HuUdDIMTea-NfYz7B1f1HWaD8pA4wqJOAZYZa49E9D0XknHwXoWLT0QsPavvCbFyA" />
+    <title lang="pl">Piłka nożna: Liga saudyjska - mecz: Al-Fayha FC - Al-Nassr FC</title>
+  </programme>
+  <programme start="20261216193000 +0000" stop="20261216203000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Magazyn Ligi Europy i Ligi Konferencji.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Magazyn Ligi Europy i Ligi Konferencji</title>
+  </programme>
+  <programme start="20261216203000 +0000" stop="20261216220000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Duma Podlasia spróbuje pomścić Lecha, który przegrał z Crystal Palace 0:4. By zaskoczyć reprezentanta Premier League, musi zagrać co najmniej tak jak w meczu z Fiorentiną w ubiegłym sezonie zakończonym wynikiem 4:2.</desc>
+    <icon src="https://iptv-epg.org/images/UzAqWDGCaUkNUariBxJHGKvBr7kuVInMka57ecqbo3tavsTzbFblZsz4NSXlvEbUehyAocr9lYtb98_abg39TYdQFOj5zoEISvVmNsX8Tw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz: Jagiellonia Białystok - Crystal Palace FC</title>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261216233000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261216233000 +0000" stop="20261217010000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217023000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłkarze Panathinaikosu AO udanie rozpoczęli zmagania w tegorocznej Lidze Konferencji UEFA, pokonując u siebie 2:0 FK Borac Banja Luka. Kairat Ałmaty na inaugurację rozgrywek zapisał na swoim koncie punkt, remisując 1:1 z Ryga FC.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - mecz: Kairat Ałmaty - Panathinaikos AO</title>
+  </programme>
+  <programme start="20261217023000 +0000" stop="20261217040000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Finał odbędzie się na stadionie Besiktasu w Stambule. Wystąpią w nim drużyny, które dotąd nigdy nie sięgnęły po żaden z europejskich pucharów. Aston Villa była tego bliska, ale w sezonie 1981/82 uległa w finale Pucharu Europy Bayernowi Monachium. Teraz zmierzy się z innym przedstawicielem Bundesligi, SC Freiburgiem, i będzie zdecydowanym faworytem tego pojedynku.</desc>
+    <icon src="https://iptv-epg.org/images/Y5iap4COfBgX5SiGORq8kEkfKqZAHrz8kNgW16tU15KflKnUvgSF9ivhSJY2ni1_DbO-ZbOEPoX-o9zl_8xHKjj8r_pvytZPK7Aaou8tkQ" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA - mecz finałowy: SC Freiburg - Aston Villa FC</title>
+  </programme>
+  <programme start="20261217040000 +0000" stop="20261217053000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Za klubem ze stolicy dwa mecze z trudnymi przeciwnikami. W pierwszym z Samsunsporem (0:1) nie udało się wywalczyć puntów, ale w starciu z Szachtarem Donieck Wojskowi zdobyli pełną pulę (2:1). Z kolei Celje było jak do tej pory bezbłędne - pokonało najpierw AEK Ateny, a następnie Shamrock Rovers.</desc>
+    <icon src="https://iptv-epg.org/images/OiwDdL0X94AHZe8cAPBOjxtrEg77MnkPZnjD9N9BKyWptksPTOQKsBFI3-BkfJazgHLHp-n1VhAC8SIaRPJ6o0gR0JmQ9Yj2m8grbaMDMA" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - mecz: NK Celje - Legia Warszawa</title>
+  </programme>
+  <programme start="20261217053000 +0000" stop="20261217060000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Atleci to magazyn dla wszystkich, którzy kochają sport. Zarówno dla tych, którzy lubią go oglądać jak i dla tych, którzy preferują czynne uprawianie sportu. W programie relacje z imprez, rozmowy z gwiazdami, a także praktyczne porady, ciekawi ludzie i wyjątkowe miejsca na sportowej mapie Polski.</desc>
+    <icon src="https://iptv-epg.org/images/wy1U7ok30X0697kgu1mfBcfkQETYtuPtvnrphVb7_u8OmmrEWClPg7ggu55IyyXdDqQOM4nXPV3Qm9xBK4ORFlcAOBcmnB_eEUo0tsg2fQ" />
+    <title lang="pl">Atleci</title>
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217073000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217073000 +0000" stop="20261217090000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217090000 +0000" stop="20261217103000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217103000 +0000" stop="20261217120000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217133000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Najciekawsze fragmenty meczów piłkarskich, które zapadły w pamięć kibicom. Fani przypomną sobie piękne akcje, niesamowite gole oraz fenomenalne interwencje bramkarzy.</desc>
+    <icon src="https://iptv-epg.org/images/ahUdNCR3kbfFm_1gW3n7ZJZ4iIggX5Av1L7jZaWZVkygcW98XnxF9tLKGS1Qbl360tGHi79R3C5DOw9nMf6hafPWYwXqoZ3RvFo0Eo_Ugw" />
+    <title lang="pl">Piłka nożna z archiwum</title>
+  </programme>
+  <programme start="20261217133000 +0000" stop="20261217150000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Najciekawsze fragmenty meczów piłkarskich, które zapadły w pamięć kibicom. Fani przypomną sobie piękne akcje, niesamowite gole oraz fenomenalne interwencje bramkarzy.</desc>
+    <icon src="https://iptv-epg.org/images/ahUdNCR3kbfFm_1gW3n7ZJZ4iIggX5Av1L7jZaWZVkygcW98XnxF9tLKGS1Qbl360tGHi79R3C5DOw9nMf6hafPWYwXqoZ3RvFo0Eo_Ugw" />
+    <title lang="pl">Piłka nożna z archiwum</title>
+  </programme>
+  <programme start="20261217150000 +0000" stop="20261217163000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Najciekawsze fragmenty meczów piłkarskich, które zapadły w pamięć kibicom. Fani przypomną sobie piękne akcje, niesamowite gole oraz fenomenalne interwencje bramkarzy.</desc>
+    <icon src="https://iptv-epg.org/images/ahUdNCR3kbfFm_1gW3n7ZJZ4iIggX5Av1L7jZaWZVkygcW98XnxF9tLKGS1Qbl360tGHi79R3C5DOw9nMf6hafPWYwXqoZ3RvFo0Eo_Ugw" />
+    <title lang="pl">Piłka nożna z archiwum</title>
+  </programme>
+  <programme start="20261217163000 +0000" stop="20261217180000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261217195000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217195000 +0000" stop="20261217220000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Konferencji UEFA - mecz: Panathinaikos AO - Brighton &amp; Hove Albion FC.</desc>
+    <icon src="https://iptv-epg.org/images/6_qMRu_0uxTQE2LE00tO7rfvuqPns45SbpL09L84fF2sIY9Nr6dVe1QrH_0b3ATr5AKkWnd-vQQ7GVvVWPMTw6gMrPVwfaIqpR6u9MPwAQ" />
+    <title lang="pl">Piłka nożna: Liga Konferencji UEFA - mecz: Panathinaikos AO - Brighton &amp; Hove Albion FC</title>
+    <live />
+  </programme>
+  <programme start="20261217220000 +0000" stop="20261217233000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261217233000 +0000" stop="20261218010000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261218010000 +0000" stop="20261218023000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261218023000 +0000" stop="20261218040000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218053000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Atleci to magazyn dla wszystkich, którzy kochają sport. Zarówno dla tych, którzy lubią go oglądać jak i dla tych, którzy preferują czynne uprawianie sportu. W programie relacje z imprez, rozmowy z gwiazdami, a także praktyczne porady, ciekawi ludzie i wyjątkowe miejsca na sportowej mapie Polski.</desc>
+    <icon src="https://iptv-epg.org/images/wy1U7ok30X0697kgu1mfBcfkQETYtuPtvnrphVb7_u8OmmrEWClPg7ggu55IyyXdDqQOM4nXPV3Qm9xBK4ORFlcAOBcmnB_eEUo0tsg2fQ" />
+    <title lang="pl">Atleci</title>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218073000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Najciekawsze fragmenty meczów piłkarskich, które zapadły w pamięć kibicom. Fani przypomną sobie piękne akcje, niesamowite gole oraz fenomenalne interwencje bramkarzy.</desc>
+    <icon src="https://iptv-epg.org/images/ahUdNCR3kbfFm_1gW3n7ZJZ4iIggX5Av1L7jZaWZVkygcW98XnxF9tLKGS1Qbl360tGHi79R3C5DOw9nMf6hafPWYwXqoZ3RvFo0Eo_Ugw" />
+    <title lang="pl">Piłka nożna z archiwum</title>
+  </programme>
+  <programme start="20261218073000 +0000" stop="20261218090000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Najciekawsze fragmenty meczów piłkarskich, które zapadły w pamięć kibicom. Fani przypomną sobie piękne akcje, niesamowite gole oraz fenomenalne interwencje bramkarzy.</desc>
+    <icon src="https://iptv-epg.org/images/ahUdNCR3kbfFm_1gW3n7ZJZ4iIggX5Av1L7jZaWZVkygcW98XnxF9tLKGS1Qbl360tGHi79R3C5DOw9nMf6hafPWYwXqoZ3RvFo0Eo_Ugw" />
+    <title lang="pl">Piłka nożna z archiwum</title>
+  </programme>
+  <programme start="20261218090000 +0000" stop="20261218103000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261218103000 +0000" stop="20261218120000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218133000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Najciekawsze fragmenty meczów piłkarskich, które zapadły w pamięć kibicom. Fani przypomną sobie piękne akcje, niesamowite gole oraz fenomenalne interwencje bramkarzy.</desc>
+    <icon src="https://iptv-epg.org/images/ahUdNCR3kbfFm_1gW3n7ZJZ4iIggX5Av1L7jZaWZVkygcW98XnxF9tLKGS1Qbl360tGHi79R3C5DOw9nMf6hafPWYwXqoZ3RvFo0Eo_Ugw" />
+    <title lang="pl">Piłka nożna z archiwum</title>
+  </programme>
+  <programme start="20261218133000 +0000" stop="20261218150000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218163000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Najciekawsze fragmenty meczów piłkarskich, które zapadły w pamięć kibicom. Fani przypomną sobie piękne akcje, niesamowite gole oraz fenomenalne interwencje bramkarzy.</desc>
+    <icon src="https://iptv-epg.org/images/ahUdNCR3kbfFm_1gW3n7ZJZ4iIggX5Av1L7jZaWZVkygcW98XnxF9tLKGS1Qbl360tGHi79R3C5DOw9nMf6hafPWYwXqoZ3RvFo0Eo_Ugw" />
+    <title lang="pl">Piłka nożna z archiwum</title>
+  </programme>
+  <programme start="20261218163000 +0000" stop="20261218173000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Magazyn Ligi Europy i Ligi Konferencji.</desc>
+    <icon src="https://iptv-epg.org/images/RQF54N-UKcZQADVmMtmfs1Q9vno_QsD9aseVu1l1cgKyelichKuhesGIw49b6m4AOMCErSFKl3YxwyeA_yjBBFRfRf27LhiFcEBP2Lyyww" />
+    <title lang="pl">Piłka nożna: Magazyn Ligi Europy i Ligi Konferencji</title>
+  </programme>
+  <programme start="20261218173000 +0000" stop="20261218190000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218203000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261218203000 +0000" stop="20261218220000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Najciekawsze fragmenty meczów piłkarskich, które zapadły w pamięć kibicom. Fani przypomną sobie piękne akcje, niesamowite gole oraz fenomenalne interwencje bramkarzy.</desc>
+    <icon src="https://iptv-epg.org/images/ahUdNCR3kbfFm_1gW3n7ZJZ4iIggX5Av1L7jZaWZVkygcW98XnxF9tLKGS1Qbl360tGHi79R3C5DOw9nMf6hafPWYwXqoZ3RvFo0Eo_Ugw" />
+    <title lang="pl">Piłka nożna z archiwum</title>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218233000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
+  </programme>
+  <programme start="20261218233000 +0000" stop="20261219010000 +0000" channel="PolsatSportPremium2.pl">
+    <category lang="pl">piłka nożna</category>
+    <category lang="pl">Sports</category>
+    <desc lang="pl">Piłka nożna: Liga Europy UEFA.</desc>
+    <icon src="https://iptv-epg.org/images/Ng_l6CsFv45TrV4S_IAtpRylv8-Vb09G00Q58UN4COX9WCT_Y5zynP-jBds7kmvSerpzWLvNvq6DQGxEAhAZPsUe82-02XYZOExAR1j0sw" />
+    <title lang="pl">Piłka nożna: Liga Europy UEFA</title>
   </programme>
   <channel id="5SPORT4K.il">
     <display-name>IL - 5SPORT 4K</display-name>
@@ -31627,26 +32591,6 @@ Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo do
     <display-name>IL - ספורט 4 HD</display-name>
     <icon src="" />
   </channel>
-  <programme start="20261212162500 +0000" stop="20261212183500 +0000" channel="5SPORT4K.il">
-    <desc lang="he">שידור חוזר: מירוצים. פורמולה 1, גרנד פרי אבו דאבי 2026: המירוץ.</desc>
-    <icon src="https://iptv-epg.org/images/SF90fVj0LXtQXFnc0UG0HSBbAedazKweegFhI9M_WSIXK6vTiZyCtr0YDfPMOldQgkeaNkaZAah1bLaD-fdNT6ysVX-KUn7jpfkLgBQ" />
-    <title lang="he">פורמולה 1</title>
-  </programme>
-  <programme start="20261212183500 +0000" stop="20261212205000 +0000" channel="5SPORT4K.il">
-    <desc lang="he">שידור חוזר: מירוצים. פורמולה 1, גרנד פרי אבו דאבי 2026: המירוץ.</desc>
-    <icon src="https://iptv-epg.org/images/SF90fVj0LXtQXFnc0UG0HSBbAedazKweegFhI9M_WSIXK6vTiZyCtr0YDfPMOldQgkeaNkaZAah1bLaD-fdNT6ysVX-KUn7jpfkLgBQ" />
-    <title lang="he">פורמולה 1</title>
-  </programme>
-  <programme start="20261212205000 +0000" stop="20261212230000 +0000" channel="5SPORT4K.il">
-    <desc lang="he">שידור חוזר: מירוצים. פורמולה 1, גרנד פרי אבו דאבי 2026: המירוץ.</desc>
-    <icon src="https://iptv-epg.org/images/SF90fVj0LXtQXFnc0UG0HSBbAedazKweegFhI9M_WSIXK6vTiZyCtr0YDfPMOldQgkeaNkaZAah1bLaD-fdNT6ysVX-KUn7jpfkLgBQ" />
-    <title lang="he">פורמולה 1</title>
-  </programme>
-  <programme start="20261212230000 +0000" stop="20261213011000 +0000" channel="5SPORT4K.il">
-    <desc lang="he">שידור חוזר: מירוצים. פורמולה 1, גרנד פרי אבו דאבי 2026: המירוץ.</desc>
-    <icon src="https://iptv-epg.org/images/SF90fVj0LXtQXFnc0UG0HSBbAedazKweegFhI9M_WSIXK6vTiZyCtr0YDfPMOldQgkeaNkaZAah1bLaD-fdNT6ysVX-KUn7jpfkLgBQ" />
-    <title lang="he">פורמולה 1</title>
-  </programme>
   <programme start="20261213011000 +0000" stop="20261213013000 +0000" channel="5SPORT4K.il">
     <desc lang="he">שידור חוזר: כדורגל. הפועל חיפה נגד עירוני טבריה, גביע הטוטו, מחזור 2.</desc>
     <icon src="https://iptv-epg.org/images/6cbOZaUgg6xTZpLD4YcK0pbQwktw4sU3bTH_ppL-wsLTUwYw9lZ_V0-hCUrDmz-zMq99QSTI-EYzF2lhJIps1zC-GredD4TA5OcuoJA" />
@@ -32061,16 +33005,6 @@ Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo do
     <desc lang="he">שידור חוזר: מירוצים. פורמולה 1, גרנד פרי אבו דאבי 2026: המירוץ.</desc>
     <icon src="https://iptv-epg.org/images/SF90fVj0LXtQXFnc0UG0HSBbAedazKweegFhI9M_WSIXK6vTiZyCtr0YDfPMOldQgkeaNkaZAah1bLaD-fdNT6ysVX-KUn7jpfkLgBQ" />
     <title lang="he">פורמולה 1</title>
-  </programme>
-  <programme start="20261212174500 +0000" stop="20261212194000 +0000" channel="ספורט4HD.il">
-    <desc lang="he">שידור ישיר: כדורגל. מנשנגלאדבך - פרנקפורט, הליגה הגרמנית, מחזור 13, עונת 2026/27. פרנקפורט רוצה מקום בצמרת ופוגשת את נועלת הטבלה, גלדבאך. שדר: ענבל מנור, פרשן: זאביק זלצר.</desc>
-    <icon src="https://iptv-epg.org/images/6LbGvbwa7r9bX4mCutlbgvMIWJui8crkisx3fJUfDQvwXmOCp2WsdNKDos5ndjXbl8yvQ6jqYc1KGCTjSxYnmK-33OBX-JXhqbOVwGE" />
-    <title lang="he">ישיר! מנשנגלאדבך - פרנקפורט</title>
-  </programme>
-  <programme start="20261212194000 +0000" stop="20261212215000 +0000" channel="ספורט4HD.il">
-    <desc lang="he">שידור ישיר: כדורגל. קומו - בולוניה. ליגה איטלקית, מחזור 15, עונת 2026/27. קומו של פברגאס רוצה צמרת ופוגשת את בולוניה שיכולה להתקרב אליה. שדר: שימי ששון פרשן: תומר קשטן.</desc>
-    <icon src="https://iptv-epg.org/images/6LbGvbwa7r9bX4mCutlbgvMIWJui8crkisx3fJUfDQvwXmOCp2WsdNKDos5ndjXbl8yvQ6jqYc1KGCTjSxYnmK-33OBX-JXhqbOVwGE" />
-    <title lang="he">ישיר! קומו - בולוניה</title>
   </programme>
   <programme start="20261213054500 +0000" stop="20261213060000 +0000" channel="ספורט4HD.il">
     <desc lang="he">שידור חוזר: כדורגל. בני סכנין - מכבי נתניה, ליגת ווינר, מחזור 14, עונת 2026/27. קרב ישיר בין שתי קבוצות שמתמודדות על הכרטיס לפלייאוף העליון. שדר: אורי לוי, פרשן: ג'ימי טורק.</desc>
